@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alperenyozcu/GuitarStudio/releases/latest"><b>⬇️ Son sürümü indir</b></a>
+  <a href="https://github.com/alperenyozcu/GuitarStudio/releases/latest"><b>Son sürümü indir</b></a>
   &nbsp;·&nbsp; <a href="#özellikler">Özellikler</a>
   &nbsp;·&nbsp; <a href="#kurulum">Kurulum</a>
   &nbsp;·&nbsp; <a href="#kaynak-koddan-çalıştırma">Kaynak koddan çalıştırma</a>
@@ -21,18 +21,18 @@ Gitar videosu çekerken sesi bir programla, görüntüyü başka bir programla k
 
 ## Özellikler
 
-- 🎙️ **Çok kanallı kayıt:** ASIO (ASIO4ALL, ses kartının kendi sürücüsü) ya da Windows ses sistemi (WASAPI). Kayıttaki gecikme otomatik düzeltilir.
-- 🎛️ **35 pedal, 86 hazır ton:** hepsi programın içinde, ek program gerekmez.
-- 🦶 **Tek tuşla ton değiştirme:** klavyeden ya da tuş gönderen bir USB footswitch ile.
-- 🎥 **Kamera kaydı:** sesle aynı zaman çizgisinde, MP4 olarak dışa aktarılır.
-- 🥁 **Altlık ekleme:** WAV, MP3, M4A, FLAC gibi dosyalar ya da YouTube linki.
-- ✂️ **Düzenleme:** taşıma, bölme, kırpma, fade in/out ve her kayda ayrı efekt. Orijinal ses dosyası değişmez.
-- 🎚️ **Mikser:** ses, pan, solo, susturma ve kanal başına 5 plugin yuvası.
-- 🔌 **Plugin desteği:** 64-bit VST2 (Guitar Rig 5, BIAS FX 2 gibi).
-- 📡 **Canlı yayın:** YouTube, Twitch, Kick, Instagram ve TikTok için RTMP/RTMPS.
-- 🎵 **Akort cihazı ve metronom:** Standart, Drop D, DADGAD, Open G ve diğer düzenler.
-- 💾 **Dışa aktarma:** MP3, WAV, ayrı kanallar veya sesli video.
-- 🌍 **Türkçe ve İngilizce** arayüz, programın içinde adım adım kullanım kılavuzu.
+- **Çok kanallı kayıt:** ASIO (ASIO4ALL, ses kartının kendi sürücüsü) ya da Windows ses sistemi (WASAPI). Kayıttaki gecikme otomatik düzeltilir.
+- **35 pedal, 86 hazır ton:** hepsi programın içinde, ek program gerekmez.
+- **Tek tuşla ton değiştirme:** klavyeden ya da tuş gönderen bir USB footswitch ile.
+- **Kamera kaydı:** sesle aynı zaman çizgisinde, MP4 olarak dışa aktarılır.
+- **Altlık ekleme:** WAV, MP3, M4A, FLAC gibi dosyalar ya da YouTube linki.
+- **Düzenleme:** taşıma, bölme, kırpma, fade in/out ve her kayda ayrı efekt. Orijinal ses dosyası değişmez.
+- **Mikser:** ses, pan, solo, susturma ve kanal başına 5 plugin yuvası.
+- **Plugin desteği:** 64-bit VST2 (Guitar Rig 5, BIAS FX 2 gibi).
+- **Canlı yayın:** YouTube, Twitch, Kick, Instagram ve TikTok için RTMP/RTMPS.
+- **Akort cihazı ve metronom:** Standart, Drop D, DADGAD, Open G ve diğer düzenler.
+- **Dışa aktarma:** MP3, WAV, ayrı kanallar veya sesli video.
+- **Türkçe ve İngilizce** arayüz, programın içinde adım adım kullanım kılavuzu.
 
 ## Pedallar
 
