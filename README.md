@@ -11,6 +11,7 @@
   &nbsp;·&nbsp; <a href="#özellikler">Özellikler</a>
   &nbsp;·&nbsp; <a href="#kurulum">Kurulum</a>
   &nbsp;·&nbsp; <a href="#kaynak-koddan-çalıştırma">Kaynak koddan çalıştırma</a>
+  &nbsp;·&nbsp; <a href="docs/MIMARI.md">Teknik yapı</a>
 </p>
 
 ![Kayıt ekranı](docs/images/kayit.png)
@@ -121,6 +122,8 @@ run.bat
 | `src/guitarstudio/ui` | Ekranlar ve bileşenler |
 | `src/guitarstudio/i18n`, `help` | Çeviriler ve kullanım kılavuzu |
 | `installer` | Kurulum sihirbazı |
+
+Programın içeride nasıl çalıştığı, akış ve sıra diyagramlarıyla **[teknik yapı notunda](docs/MIMARI.md)** anlatılıyor.
 
 ## Kullanılan teknolojiler
 
