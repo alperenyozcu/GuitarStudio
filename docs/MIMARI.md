@@ -5,7 +5,7 @@ Bu not, programın içeride nasıl çalıştığını anlatır: ses nereden gire
 **İçindekiler**
 
 1. [Genel bakış](#1-genel-bakış)
-2. [İş parçacıkları](#2-iş-parçacıkları)
+2. [Paralel çalışan iş parçacıkları](#2-paralel-çalışan-iş-parçacıkları)
 3. [Bir ses tamponunun yolculuğu](#3-bir-ses-tamponunun-yolculuğu)
 4. [Kayıt akışı](#4-kayıt-akışı)
 5. [Ses ve video nasıl senkron kalıyor?](#5-ses-ve-video-nasıl-senkron-kalıyor)
@@ -63,7 +63,7 @@ Windows'a özgü işler için ayrı bir C++ katmanı yazılmadı. WASAPI, Media 
 | Canlı yayın | FFmpeg, ayrı işlem olarak |
 | YouTube'dan altlık | yt-dlp, ayrı işlem olarak |
 
-## 2. İş parçacıkları
+## 2. Paralel çalışan iş parçacıkları
 
 Gerçek zamanlı seste temel kural şudur: **ses iş parçacığı hiçbir şeyi beklememelidir.** 48 kHz'de 128 örneklik bir tampon yaklaşık 2,7 ms sürer. Hesap bu süreye yetişmezse cızırtı duyulur. Bu yüzden disk, kamera, ağ ve arayüz işleri başka iş parçacıklarında yürür.
 
