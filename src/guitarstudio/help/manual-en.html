@@ -1,0 +1,272 @@
+<html>
+<head>
+<style>
+  body { color: #D7DAE0; margin: 0px 28px 28px 28px; }
+  h1 { color: #FFC174; font-size: 26pt; margin-top: 18px; margin-bottom: 2px; }
+  h2 { color: #FFC174; font-size: 19pt; margin-top: 26px; margin-bottom: 6px; }
+  h3 { color: #F1F2F4; font-size: 14pt; margin-top: 14px; margin-bottom: 4px; }
+  p { margin-top: 4px; margin-bottom: 6px; }
+  ul, ol { margin-top: 2px; margin-bottom: 6px; margin-left: 22px; }
+  li { margin-bottom: 3px; }
+  b { color: #F1F2F4; }
+  .lead { color: #A9AEB8; font-size: 14pt; }
+  .tip { background-color: #1E2A27; color: #CFE9E1; padding: 8px; margin-top: 8px; margin-bottom: 8px; }
+  .warn { background-color: #2E2516; color: #F3DDB6; padding: 8px; margin-top: 8px; margin-bottom: 8px; }
+  .key { background-color: #2B2F36; color: #FFC174; font-family: monospace; }
+  .muted { color: #8E94A0; }
+  td { padding: 4px 10px 4px 0px; vertical-align: top; color: #D7DAE0; }
+  th { padding: 4px 10px 4px 0px; text-align: left; color: #FFC174; }
+  a { color: #5EEAD4; }
+</style>
+</head>
+<body>
+
+<h1>GuitarStudio user guide</h1>
+<p class="lead">Plug your guitar into the computer, hear it with no delay, play through effects, record and share. This guide walks you through everything a first-time user needs, step by step.</p>
+
+<a name="baslarken"></a><h2>1. Getting started</h2>
+<h3>What you need</h3>
+<ul>
+  <li>A computer with Windows 10 or 11.</li>
+  <li>An <b>audio interface</b> to connect the guitar (e.g. a USB sound card or guitar interface). The computer's own mic input works too, but sounds worse.</li>
+  <li>The free <b>ASIO4ALL</b> driver. It makes the sound come through with no noticeable delay. If your interface has its own ASIO driver, that is even better.</li>
+  <li>Headphones or speakers.</li>
+</ul>
+<h3>First start</h3>
+<ol>
+  <li>Plug the guitar into the interface's input and your headphones into its output.</li>
+  <li>Double-click the orange <b>GuitarStudio</b> icon on the desktop or in the program folder.</li>
+  <li>A short intro animation plays (click to skip), then the <b>start screen</b> opens.</li>
+  <li>Choose <b>New project</b>. The program connects to the sound card you used last (ASIO4ALL the first time).</li>
+  <li>Play the guitar: if the box at the top right shows your sound card with a green light, you are ready.</li>
+</ol>
+<div class="tip"><b>Tip:</b> No sound? Go to the <b>Devices</b> screen and watch which input's level bar moves while you play. Set the track's input to that one (see section 3).</div>
+
+<a name="baslangic"></a><h2>2. Start screen</h2>
+<ul>
+  <li><b>New project:</b> a window asks for the project's name, place, tempo, time signature and first track; press <b>Create project</b>. Unless you change the place, it is saved in Documents\GuitarStudio. <b>New project...</b> in the <b>Project</b> menu opens the same window.</li>
+  <li><b>Open project:</b> lets you pick a project (a project.gstudio file) on your computer.</li>
+  <li><b>Recent projects:</b> the projects you opened last; click one to open it. Right-click: show folder, remove from list, delete project.</li>
+  <li>The <b>✕</b> button deletes a project. It asks "are you sure?" first; the files go to the Recycle Bin, so you can get them back.</li>
+  <li><b>Play without a project:</b> just play and try tones without saving. If you record something you like, <span class="key">&nbsp;Ctrl+S&nbsp;</span> turns it into a real project.</li>
+  <li>Untick <b>Show at startup</b> to open the last project directly. You can always open this screen again from the <b>Project</b> menu.</li>
+</ul>
+<p>Closing this screen while the program is starting (X or <span class="key">&nbsp;Esc&nbsp;</span>) closes the program.</p>
+
+<a name="aygitlar"></a><h2>3. Connecting the sound card (Devices)</h2>
+<ol>
+  <li>Open the <b>Devices</b> tab at the top.</li>
+  <li>Pick your sound card in the <b>Driver</b> list: ASIO drivers first (ASIO4ALL v2, your interface's own driver), Windows sound cards below them.</li>
+  <li>Press <b>Connect</b>. The <b>Inputs</b> card shows a level bar for every input.</li>
+  <li>Play and watch which bar moves. Use that input for the track on the Record screen.</li>
+</ol>
+<h3>Latency (hearing yourself late)</h3>
+<p>The program adds no delay of its own; only the sound card's <b>buffer size</b> decides it.</p>
+<ul>
+  <li>With an ASIO driver, press <b>Open the ASIO panel</b>. The panel opens inside the program, right above the button.</li>
+  <li>Set <b>ASIO Buffer Size</b> between 64 and 128. Smaller = less delay.</li>
+  <li>If you hear crackles or clicks, raise it one step.</li>
+  <li>A <b>Latency (round trip)</b> under 10 ms is excellent; up to 20 ms is comfortable to play.</li>
+</ul>
+<div class="warn"><b>Important:</b> ASIO4ALL uses the sound card exclusively. If another music program (FL Studio, a video playing in the browser, etc.) holds the audio, GuitarStudio may not connect; close the other program and press <b>Connect</b> again.</div>
+<h3>Sound cards without ASIO</h3>
+<p>Cards marked "· Windows" use Windows' own sound system. Other programs keep their sound, but the delay is a bit higher (about 30-45 ms). Here you get a <b>Buffer</b> choice instead of the ASIO panel, and the <b>Output</b> list lets you pick other speakers or headphones.</p>
+
+<a name="kayit"></a><h2>4. Recording</h2>
+<h3>Preparing</h3>
+<ol>
+  <li>Open the <b>Record</b> tab. A new project has a guitar track ready; otherwise press <b>Add track</b>.</li>
+  <li>Set the track's <b>input</b> to the one your guitar is plugged into.</li>
+  <li>Turn on the <b>K</b> (armed) button in the track header. You now hear yourself in the headphones.</li>
+  <li>If you like, set the tempo (<b>BPM</b>) and time signature (e.g. 4/4) in the top bar.</li>
+</ol>
+<h3>Recording</h3>
+<ol>
+  <li>Press the red <b>Record</b> button or <span class="key">&nbsp;R&nbsp;</span>.</li>
+  <li>With <b>Count-in</b> on, recording starts after one bar: an orange 4, 3, 2, 1 counts down next to the button.</li>
+  <li>When you are done press <b>Stop</b> or <span class="key">&nbsp;Space&nbsp;</span>. The take appears as a waveform on the timeline.</li>
+  <li>To listen: <span class="key">&nbsp;Home&nbsp;</span> goes back to the start, <span class="key">&nbsp;Space&nbsp;</span> plays.</li>
+</ol>
+<h3>Metronome and count-in</h3>
+<p>The <b>Metronome</b> clicks in tempo; <b>Count-in</b> counts one bar before recording. Both are off in a new project; turn them on with the buttons in the top bar. The metronome volume is on the Devices screen.</p>
+<h3>Editing takes</h3>
+<ul>
+  <li><b>Move:</b> drag a take. With <b>Snap to beat</b> on, it lands on the metronome's beat lines; hold <span class="key">&nbsp;Alt&nbsp;</span> while dragging to move it freely.</li>
+  <li><b>Split:</b> put the playhead where you want and press <b>Split</b> or <span class="key">&nbsp;B&nbsp;</span>.</li>
+  <li><b>Trim:</b> drag the left or right edge of a take inwards. Nothing is deleted: drag the edge back and the sound returns.</li>
+  <li><b>Duplicate:</b> right-click the take &rarr; <b>Duplicate</b>: the same take is added right after it.</li>
+  <li><b>Delete:</b> click the take, then <span class="key">&nbsp;Del&nbsp;</span>.</li>
+  <li><b>Undo:</b> <span class="key">&nbsp;Ctrl+Z&nbsp;</span> takes back your last edit of a take (move, split, trim, delete, effect...). It does not undo recording.</li>
+  <li><b>Zoom:</b> turn the mouse wheel while holding <span class="key">&nbsp;Ctrl&nbsp;</span>.</li>
+  <li><b>Select a range:</b> drag on the ruler at the top (to export only that part).</li>
+  <li>In the track header, <b>S</b> = solo (only this track), <b>M</b> = mute. The speaker icon in the quick mixer below does the same.</li>
+</ul>
+<h3>Effects on a single take</h3>
+<p>Right-click a take (or an audio file you added) &rarr; <b>Effects</b>. While you change the settings, <b>Listen</b> plays the result; <b>Apply</b> keeps it, <b>Cancel</b> goes back.</p>
+<ul>
+  <li><b>Fade in / fade out:</b> the sound rises or falls slowly. You can also drag the white dots in the take's upper corners.</li>
+  <li><b>Take volume</b> turns only that take up or down; <b>Normalize volume</b> finds the best level by itself.</li>
+  <li><b>Noise gate, compressor, EQ, Lo-Fi, chorus, delay and reverb</b> are applied to that take only. A take with effects shows <b>FX</b>.</li>
+</ul>
+<p>Your audio file never changes: you can edit or remove the effects later. The <b>raw</b> option of the export gives the take without them.</p>
+<div class="tip"><b>What you hear is what you keep:</b> when you record on a track with a tone, the effected sound is recorded too. Changing the tone later doesn't change old takes. To hear a take with the new tone, right-click it &rarr; <b>Remove the recorded effect</b>.</div>
+
+<a name="altlik"></a><h2>5. Backing tracks (audio files and YouTube)</h2>
+<h3>Audio file</h3>
+<p>Use <b>Add audio file (backing track)</b> to add drums or a backing track. MP3, WAV, M4A, FLAC, WMA, AIFF and the sound of videos open. You can pick several files; each one goes on a new track. A copy is stored in the project, so deleting the original doesn't break it.</p>
+<h3>YouTube</h3>
+<ol>
+  <li>Press <b>YouTube</b> and paste a video link (a link on the clipboard is filled in for you).</li>
+  <li>The first time, the program asks to download the free <b>yt-dlp</b> tool; it is downloaded once.</li>
+  <li>The video's sound is downloaded and put on a new track, ready to play along and record.</li>
+</ol>
+<p class="muted">Use it only with content you have the rights to, or for personal practice.</p>
+
+<a name="efektler"></a><h2>6. Effects and tones</h2>
+<p>The <b>Effects</b> tab looks like a real pedalboard. The sound flows left to right along the cables: INPUT (guitar) &rarr; pedals &rarr; OUTPUT.</p>
+<h3>Factory tones</h3>
+<p>On the left is the <b>tone browser</b>: <b>Banks</b> &middot; <b>Tone list</b> &middot; <b>Details</b>. 86 ready-made tones come in banks by style: Clean, Blues, Rock, Metal, Solo, Funk, Jazz, Country, Pop / Indie, Ambient, Experimental. Click a tone to play through it right away.</p>
+<ul>
+  <li>Press the star to add a tone to <b>Favorites</b>.</li>
+  <li>The search box finds tones by name, bank or the pedals inside ("delay" lists tones with a delay).</li>
+  <li><b>New bank</b> makes your own folder; right-click a tone &rarr; <b>Move to folder</b>.</li>
+  <li><b>Factory tones</b> brings back factory tones you deleted.</li>
+</ul>
+<h3>Making your own tone</h3>
+<ol>
+  <li>Press <b>+ Add pedal</b>. Browse the pedals by type or search ("drive", "echo", "funk").</li>
+  <li>Drag a knob or turn the wheel over it. Double-click resets it.</li>
+  <li>The footswitch turns a pedal on/off; the arrows move it in the chain, × removes it.</li>
+  <li>When you like it, type a name in <b>Tone name</b> and press <b>Save</b>. The tone is available in all your projects.</li>
+</ol>
+<h3>Looper</h3>
+<p>The Looper pedal records what you play and repeats it: 1st press records, 2nd press closes the loop and plays, further presses switch between overdub and play, a double press stops. From the keyboard: <span class="key">&nbsp;L&nbsp;</span> and <span class="key">&nbsp;Shift+L&nbsp;</span>. The loop keeps playing when you change tones, so you can record a rhythm with one tone and solo over it with another.</p>
+<div class="tip"><b>Hum or buzz?</b> Every factory tone starts with a <b>Noise gate</b>. If you still hear buzz while not playing, turn that pedal's <b>Threshold</b> knob a little to the right. Keeping the guitar's volume knob fully up and the cables away from power cables also reduces noise.</div>
+
+<a name="gecis"></a><h2>7. Switching tones (My pedal)</h2>
+<p>On the Record screen, above the mixer, there is a <b>tone display</b> like a multi-effects screen: the playing tone in the middle, the previous and next on the sides. Switch with the arrows or the <span class="key">&nbsp;&rarr;&nbsp;</span> / <span class="key">&nbsp;&larr;&nbsp;</span> keys; switching makes no click.</p>
+<ol>
+  <li>Choose which tones to switch between in <b>Settings &rarr; Tone switching</b>.</li>
+  <li><b>Add</b> next to a tone on the left puts it into <b>My pedal</b> on the right.</li>
+  <li>Reorder My pedal with the arrows; the bin removes a tone from the pedal (the tone is not deleted).</li>
+  <li>You can give each tone its own key. If your USB footswitch sends key presses, assign that key.</li>
+</ol>
+<p>If the track has a plugin like Guitar Rig or BIAS FX, it shows up in the list as a single tone. Only one of them plays at a time.</p>
+
+<a name="pluginler"></a><h2>8. Plugins (Guitar Rig, BIAS FX...)</h2>
+<ol>
+  <li>On the <b>Mixer</b> tab select a track and press <b>+ Add plugin</b> in the panel on the right.</li>
+  <li>The menu has <b>My tones</b> (your saved tones), <b>The program's plugins</b> (Noise gate, Compressor, EQ, Chorus, Delay, Reverb) and <b>Plugins on this computer</b> (VST).</li>
+  <li>Click a plugin's name to open its window. The round light turns it on/off, × removes it from the slot.</li>
+</ol>
+<p>Every track has 5 plugin slots; the sound goes through them top to bottom. If a plugin is missing, use <b>Add plugin folder...</b> in the menu to point to its folder.</p>
+<p class="muted">64-bit VST2 plugins are supported. VST3 and instrument (synth) plugins are not.</p>
+
+<a name="mikser"></a><h2>9. Mixer</h2>
+<ul>
+  <li>Each track has a volume fader, a left-right balance (pan), solo and mute.</li>
+  <li>The <b>Main output</b> is the sum of all tracks. If its meter goes red ("CLIPPING"), turn things down a little. <b>Mute</b> silences the speakers, the metronome and the live stream together; exports are not affected, and the sound is on again when the project is reopened.</li>
+  <li>Double-click a track's name to rename it. The <b>+ Add track</b> card next to the last track adds a new one.</li>
+</ul>
+
+<a name="video"></a><h2>10. Camera and video</h2>
+<ol>
+  <li>On the Record screen, press <b>Camera</b> in the <b>After recording stops</b> card. If you have several cameras, pick one below it.</li>
+  <li>With the camera on, recording also films video together with the sound.</li>
+  <li>On playback the video stays in sync with the sound; a film strip of it appears below the tracks.</li>
+  <li>To delete a video, click its strip and press <span class="key">&nbsp;Del&nbsp;</span> (the audio takes stay).</li>
+</ol>
+<div class="tip"><b>Tip:</b> If your phone runs Android 14 or later and its USB settings offer "Webcam", connect it with a cable and use it as a webcam; it appears in the program like any camera.</div>
+
+<h3>Live streaming</h3>
+<ol>
+  <li>On the Record screen, press <b>Live stream</b> below the tracks and choose the platform (YouTube, Twitch, Kick, Instagram, TikTok).</li>
+  <li>Paste the <b>stream key</b> the platform gives you; the window says where to find it. Your account password is never needed. Never share the key: anyone who has it can stream on your channel.</li>
+  <li>Turn the camera on. <b>Test it (10 s)</b> films a short video without going online and opens it, so you can check sound and picture.</li>
+  <li>Press <b>Go live</b>. The first time, the free FFmpeg program is downloaded. All tracks, tones and plugins are sent; the metronome is not.</li>
+  <li>Press <b>Record</b> while on air and a <b>Live stream</b> row opens below the tracks: the stream is recorded too. Double-click to watch it; get the MP4 with <b>Live stream recording</b> on the <b>Export</b> screen.</li>
+</ol>
+<div class="tip"><b>Tip:</b> Make your first try an "Unlisted" stream on YouTube: your followers won't see it.</div>
+
+<a name="disaaktar"></a><h2>11. Exporting (sharing)</h2>
+<ol>
+  <li>Open the <b>Export</b> tab.</li>
+  <li>Choose what you want:
+    <ul>
+      <li><b>Mix:</b> all tracks with effects and mixer settings in one file (use this for sharing).</li>
+      <li><b>Separate tracks:</b> each track in its own file (to mix in another program).</li>
+      <li><b>Video with sound (MP4):</b> the camera picture plus the sound of the tracks you choose; plays on phones, YouTube and Instagram.</li>
+      <li><b>Live stream recording:</b> what you recorded while on air, as the viewers saw and heard it (MP4).</li>
+    </ul>
+  </li>
+  <li><b>Audio format:</b> MP3 (small file) or WAV (lossless). <b>Range:</b> the whole recording or the part selected on the ruler.</li>
+  <li>Press <b>Export</b>; you can rename the files in the window that opens. They are written to the project's export folder.</li>
+</ol>
+<p>The <b>Final check</b> card shows loudness and the highest peak; if it warns about clipping, turn the mix down a little.</p>
+
+<a name="akort"></a><h2>12. Tuner</h2>
+<ul>
+  <li>Open the <b>Tuner</b> tab and play one string on its own. Like a tuner pedal, all sound is muted while this screen is open.</li>
+  <li>The note name is in the middle, the needle shows how flat or sharp you are. When it turns green and says <b>In tune</b>, you are done.</li>
+  <li>When flat it says "tighten the string", when sharp "loosen the string".</li>
+  <li>Tunings: Standard, Half step down, Drop D, Whole step down, Drop C, DADGAD, Open G, Open D and Chromatic. Reference A is 440 Hz and can be changed.</li>
+</ul>
+
+<a name="ayarlar"></a><h2>13. Settings</h2>
+<p>The gear icon at the top right opens <b>Settings</b>.</p>
+<ul>
+  <li><b>Shortcuts:</b> change the key of every action (press <b>Change</b>, then the new key).</li>
+  <li><b>Language:</b> Türkçe or English. The program reopens with the same project.</li>
+  <li><b>Tone switching:</b> the My pedal list (see section 7).</li>
+</ul>
+
+<a name="kisayollar"></a><h2>14. Keyboard shortcuts</h2>
+<table cellspacing="0">
+  <tr><th>Key</th><th>What it does</th></tr>
+  <tr><td><span class="key">&nbsp;Space&nbsp;</span></td><td>Play / stop</td></tr>
+  <tr><td><span class="key">&nbsp;R&nbsp;</span></td><td>Start recording</td></tr>
+  <tr><td><span class="key">&nbsp;Home&nbsp;</span></td><td>Back to start</td></tr>
+  <tr><td><span class="key">&nbsp;B&nbsp;</span></td><td>Split the selected track at the playhead</td></tr>
+  <tr><td><span class="key">&nbsp;Del&nbsp;</span></td><td>Delete the selected take or video</td></tr>
+  <tr><td><span class="key">&nbsp;Ctrl+Z&nbsp;</span></td><td>Undo the last edit of a take</td></tr>
+  <tr><td><span class="key">&nbsp;Ctrl+S&nbsp;</span></td><td>Save the project</td></tr>
+  <tr><td><span class="key">&nbsp;M&nbsp;</span></td><td>Metronome on / off</td></tr>
+  <tr><td><span class="key">&nbsp;&rarr;&nbsp;</span> / <span class="key">&nbsp;&larr;&nbsp;</span></td><td>Next / previous tone</td></tr>
+  <tr><td><span class="key">&nbsp;L&nbsp;</span></td><td>Looper: record / play / overdub</td></tr>
+  <tr><td><span class="key">&nbsp;Shift+L&nbsp;</span></td><td>Looper: stop</td></tr>
+  <tr><td><span class="key">&nbsp;Ctrl&nbsp;</span> + wheel</td><td>Zoom the timeline in / out</td></tr>
+</table>
+<p class="muted">While typing in a text box (BPM, track name) keys go to the text; click outside the box and the shortcuts work again.</p>
+
+<a name="sorunlar"></a><h2>15. Troubleshooting</h2>
+<h3>No sound at all</h3>
+<ul>
+  <li>Is there a green light in the box at the top right? If not: <b>Devices</b> &rarr; <b>Connect</b>.</li>
+  <li>Is the track's <b>K</b> button on and its input right? Watch which input moves on the Devices screen while you play.</li>
+  <li>Another program may hold the sound card: close it and connect again.</li>
+  <li>The Tuner screen mutes the sound on purpose; switch to another screen.</li>
+</ul>
+<h3>I hear myself late</h3>
+<p>Use ASIO4ALL and lower the buffer size (section 3). Windows sound cards naturally have more delay.</p>
+<h3>Crackles and clicks</h3>
+<p>Raise the buffer size one step. Use the "High performance" power mode and close heavy programs.</p>
+<h3>Hum or buzz</h3>
+<p>Turn the <b>Threshold</b> knob of the tone's <b>Noise gate</b> to the right. Keep the guitar's volume knob fully up, don't set the interface's input gain too high, and keep cables away from adapters and power cables.</p>
+<h3>A plugin is not in the list</h3>
+<p>Make sure it is a 64-bit VST2 (.dll); then Mixer &rarr; + Add plugin &rarr; <b>Add plugin folder...</b> and point to its folder.</p>
+<h3>YouTube download failed</h3>
+<p>Check that the link is right and the video is public. When YouTube changes things the tool may need an update: delete yt-dlp.exe in Documents\GuitarStudio\tools; a new one is downloaded next time.</p>
+<h3>Where is my recording?</h3>
+<p>Projects live in their own folders under Documents\GuitarStudio. Click the <b>Project folder</b> line on the Devices screen to open it. Raw takes are in audio, exports in export, videos in video.</p>
+
+<a name="gelistirici"></a><h2>16. Developer</h2>
+<table cellspacing="0">
+  <tr><td><b>Program</b></td><td>GuitarStudio &middot; guitar recording studio</td></tr>
+  <tr><td><b>Design and development</b></td><td>Alperen Yozcu</td></tr>
+  <tr><td><b>E-mail</b></td><td><a href="mailto:alperenyozcu@hotmail.com">alperenyozcu@hotmail.com</a></td></tr>
+</table>
+<p>Questions, ideas or found a bug? Send an e-mail. When reporting a bug, write what you did, what you expected and what happened; that makes it much faster to fix.</p>
+<p class="muted">Open-source parts: JAsioHost (LGPL), JNA (Apache 2.0), yt-dlp (Unlicense), the Space Grotesk, Geist and Space Mono fonts (SIL OFL), Material Icons (Apache 2.0). ASIO is a trademark of Steinberg Media Technologies GmbH.</p>
+
+</body>
+</html>

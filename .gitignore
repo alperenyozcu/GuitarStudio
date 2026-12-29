@@ -1,0 +1,7 @@
+# Build output
+/out/
+/build/
+/dist/
+
+# Made by make-shortcut.ps1, holds paths of one computer
+*.lnk

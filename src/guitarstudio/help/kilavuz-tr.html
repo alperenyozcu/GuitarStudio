@@ -1,0 +1,272 @@
+<html>
+<head>
+<style>
+  body { color: #D7DAE0; margin: 0px 28px 28px 28px; }
+  h1 { color: #FFC174; font-size: 26pt; margin-top: 18px; margin-bottom: 2px; }
+  h2 { color: #FFC174; font-size: 19pt; margin-top: 26px; margin-bottom: 6px; }
+  h3 { color: #F1F2F4; font-size: 14pt; margin-top: 14px; margin-bottom: 4px; }
+  p { margin-top: 4px; margin-bottom: 6px; }
+  ul, ol { margin-top: 2px; margin-bottom: 6px; margin-left: 22px; }
+  li { margin-bottom: 3px; }
+  b { color: #F1F2F4; }
+  .lead { color: #A9AEB8; font-size: 14pt; }
+  .tip { background-color: #1E2A27; color: #CFE9E1; padding: 8px; margin-top: 8px; margin-bottom: 8px; }
+  .warn { background-color: #2E2516; color: #F3DDB6; padding: 8px; margin-top: 8px; margin-bottom: 8px; }
+  .key { background-color: #2B2F36; color: #FFC174; font-family: monospace; }
+  .muted { color: #8E94A0; }
+  td { padding: 4px 10px 4px 0px; vertical-align: top; color: #D7DAE0; }
+  th { padding: 4px 10px 4px 0px; text-align: left; color: #FFC174; }
+  a { color: #5EEAD4; }
+</style>
+</head>
+<body>
+
+<h1>GuitarStudio kullanım kılavuzu</h1>
+<p class="lead">Gitarını bilgisayara bağla, gecikmesiz duy, efektlerle çal, kaydet ve paylaş. Bu kılavuz programı ilk kez açan birinin bilmesi gereken her şeyi adım adım anlatır.</p>
+
+<a name="baslarken"></a><h2>1. Başlarken</h2>
+<h3>Neye ihtiyacın var?</h3>
+<ul>
+  <li>Windows 10 veya 11 yüklü bir bilgisayar.</li>
+  <li>Gitarı bilgisayara bağlamak için bir <b>ses kartı</b> (ör. USB ses kartı ya da gitar arayüzü). Bilgisayarın kendi mikrofon girişi de çalışır ama kalitesi düşüktür.</li>
+  <li><b>ASIO4ALL</b> sürücüsü (ücretsiz). Sesin gecikmesiz gelmesini sağlar. Ses kartının kendi ASIO sürücüsü varsa o daha da iyidir.</li>
+  <li>Kulaklık ya da hoparlör.</li>
+</ul>
+<h3>İlk çalıştırma</h3>
+<ol>
+  <li>Gitarı ses kartının girişine, kulaklığı çıkışına tak.</li>
+  <li>Masaüstündeki ya da proje klasöründeki turuncu <b>GuitarStudio</b> simgesine çift tıkla.</li>
+  <li>Kısa bir açılış animasyonu gelir (tıklarsan geçilir), ardından <b>başlangıç ekranı</b> açılır.</li>
+  <li><b>Yeni proje</b> de. Program son kullandığın ses kartına (ilk seferde ASIO4ALL'a) kendiliğinden bağlanır.</li>
+  <li>Gitarı çal: sağ üstteki kutuda ses kartının adı ve yeşil bir ışık görüyorsan hazırsın.</li>
+</ol>
+<div class="tip"><b>İpucu:</b> Ses gelmiyorsa önce <b>Aygıtlar</b> ekranına git ve gitarı çalarken hangi girişin seviye çubuğu oynuyor bak. Kanalın girişini o yap (bkz. bölüm 3).</div>
+
+<a name="baslangic"></a><h2>2. Başlangıç ekranı</h2>
+<ul>
+  <li><b>Yeni proje:</b> açılan pencerede projenin adını, kaydedileceği yeri, tempoyu, ölçüyü ve ilk kanalın adını yaz, <b>Projeyi oluştur</b>'a bas. Yer değiştirmezsen Belgeler\GuitarStudio klasörüne kaydedilir. Aynı pencere <b>Proje</b> menüsündeki <b>Yeni proje...</b> ile de açılır.</li>
+  <li><b>Proje aç:</b> bilgisayardaki bir projeyi (project.gstudio dosyası) seçtirir.</li>
+  <li><b>Son projeler:</b> son açtığın projeler; tıklayınca açılır. Sağ tık: klasörünü göster, listeden kaldır, projeyi sil.</li>
+  <li><b>✕</b> düğmesi projeyi siler. Önce "emin misiniz?" diye sorar; dosyalar Geri Dönüşüm Kutusu'na gider, yanlışlıkla sildiysen oradan geri alabilirsin.</li>
+  <li><b>Projesiz çal:</b> kaydetmeden sadece çalmak ve ton denemek için. Beğendiğin bir şey kaydedersen <span class="key">&nbsp;Ctrl+S&nbsp;</span> onu gerçek bir projeye çevirir.</li>
+  <li><b>Açılışta göster</b> kutusunu kapatırsan program doğrudan son projeyle açılır. Ekranı her zaman <b>Proje</b> menüsünden yeniden açabilirsin.</li>
+</ul>
+<p>Program açılırken bu ekranı kapatırsan (X ya da <span class="key">&nbsp;Esc&nbsp;</span>) program da kapanır.</p>
+
+<a name="aygitlar"></a><h2>3. Ses kartını bağlama (Aygıtlar)</h2>
+<ol>
+  <li>Üstteki <b>Aygıtlar</b> sekmesine geç.</li>
+  <li><b>Sürücü</b> listesinden ses kartını seç: önce ASIO sürücüleri (ASIO4ALL v2, kartın kendi sürücüsü), altında Windows ses kartları gelir.</li>
+  <li><b>Bağlan</b>'a bas. <b>Girişler</b> kartında her girişin seviye çubuğu görünür.</li>
+  <li>Gitarı çal ve hangi çubuğun oynadığına bak. Kayıt ekranında kanalın girişini o yap.</li>
+</ol>
+<h3>Gecikme (çaldığın sesi geç duyma)</h3>
+<p>Program sese hiçbir gecikme eklemez; gecikmeyi yalnızca ses kartının <b>tampon boyutu</b> belirler.</p>
+<ul>
+  <li>ASIO sürücüsündeyken <b>ASIO panelini aç</b> düğmesine bas. Panel programın içinde, düğmenin üstünde açılır.</li>
+  <li><b>ASIO Buffer Size</b> değerini 64 ile 128 arasına getir. Küçük değer = daha az gecikme.</li>
+  <li>Cızırtı ya da çıtırtı olursa değeri bir kademe büyüt.</li>
+  <li>Ekrandaki <b>Gecikme (gidiş-dönüş)</b> değeri 10 ms'nin altındaysa çok iyi, 20 ms'ye kadar rahat çalınır.</li>
+</ul>
+<div class="warn"><b>Önemli:</b> ASIO4ALL ses kartını tek başına kullanır. Başka bir müzik programı (FL Studio, tarayıcıda çalan video vb.) sesi tutuyorsa GuitarStudio bağlanamayabilir; diğer programı kapatıp tekrar <b>Bağlan</b>'a bas.</div>
+<h3>ASIO'su olmayan ses kartları</h3>
+<p>Listede "· Windows" yazan kartlar Windows'un kendi ses sistemiyle çalışır. Diğer programların sesi kesilmez, ama gecikme biraz fazladır (yaklaşık 30-45 ms). Burada ASIO paneli yerine <b>Tampon</b> seçimi vardır. <b>Çıkış</b> listesinden başka bir hoparlör/kulaklık seçebilirsin.</p>
+
+<a name="kayit"></a><h2>4. Kayıt yapma</h2>
+<h3>Hazırlık</h3>
+<ol>
+  <li><b>Kayıt</b> sekmesine geç. Yeni projede bir gitar kanalı hazırdır; yoksa <b>Kanal ekle</b>'ye bas.</li>
+  <li>Kanalın <b>giriş</b> seçiminden gitarın bağlı olduğu girişi seç.</li>
+  <li>Kanal başlığındaki <b>K</b> (kayda hazır) düğmesini aç. Artık kendini kulaklıktan duyarsın.</li>
+  <li>İstersen üst çubuktan tempoyu (<b>BPM</b>) ve ölçüyü (4/4 gibi) ayarla.</li>
+</ol>
+<h3>Kaydetme</h3>
+<ol>
+  <li>Kırmızı <b>Kayıt</b> düğmesine ya da <span class="key">&nbsp;R&nbsp;</span> tuşuna bas.</li>
+  <li><b>Sayım</b> açıksa kayıt bir ölçü sayarak başlar: düğmenin yanında turuncu 4, 3, 2, 1 görünür.</li>
+  <li>Bitirince <b>Durdur</b> ya da <span class="key">&nbsp;Boşluk&nbsp;</span>. Kayıt zaman çizelgesinde dalga olarak belirir.</li>
+  <li>Dinlemek için <span class="key">&nbsp;Home&nbsp;</span> ile başa dön, <span class="key">&nbsp;Boşluk&nbsp;</span> ile çal.</li>
+</ol>
+<h3>Metronom ve sayım</h3>
+<p><b>Metronom</b> tempoda tık sesi verir, <b>Sayım</b> kayıttan önce bir ölçü sayar. Yeni projede ikisi de kapalıdır; üst çubuktaki düğmelerle açılır. Metronomun sesi Aygıtlar ekranından ayarlanır.</p>
+<h3>Kayıtları düzenleme</h3>
+<ul>
+  <li><b>Taşıma:</b> kaydı fareyle sürükle. <b>Vuruşa yapıştır</b> açıkken kayıt metronomun vuruş çizgilerine oturur; serbest kaydırmak için sürüklerken <span class="key">&nbsp;Alt&nbsp;</span> tuşunu basılı tut.</li>
+  <li><b>Bölme:</b> oynatma çizgisini istediğin yere getir, <b>Böl</b> ya da <span class="key">&nbsp;B&nbsp;</span>.</li>
+  <li><b>Kırpma:</b> kaydın sol ya da sağ kenarını içeri sürükle. Ses silinmez, kenarı geri çekince döner.</li>
+  <li><b>Çoğaltma:</b> kayda sağ tık &rarr; <b>Çoğalt</b>: aynı kayıt hemen arkasına eklenir.</li>
+  <li><b>Silme:</b> kayda tıkla, <span class="key">&nbsp;Del&nbsp;</span>.</li>
+  <li><b>Geri alma:</b> <span class="key">&nbsp;Ctrl+Z&nbsp;</span> kayıtlarda yaptığın son düzenlemeyi geri alır (taşıma, bölme, kırpma, silme, efekt...). Yeni kayıt yapmayı geri almaz.</li>
+  <li><b>Yakınlaştırma:</b> <span class="key">&nbsp;Ctrl&nbsp;</span> basılıyken fare tekerini çevir.</li>
+  <li><b>Bölge seçme:</b> üstteki cetvelde sürükle (dışa aktarırken sadece o kısmı almak için).</li>
+  <li>Kanal başlığında <b>S</b> = solo (sadece o kanal), <b>M</b> = sustur. Alttaki hızlı mikserde hoparlör simgesi de aynı işi yapar.</li>
+</ul>
+<h3>Bir kayda efekt verme</h3>
+<p>Kayda (ya da eklediğin ses dosyasına) sağ tık &rarr; <b>Efektler</b>. Açılan pencerede ayarları değiştirirken <b>Dinle</b> ile sonucu duyarsın; <b>Uygula</b> saklar, <b>Vazgeç</b> eski haline döndürür.</p>
+<ul>
+  <li><b>Fade in / fade out:</b> ses yavaşça açılır ya da kısılır. Kaydın üst köşelerindeki beyaz noktaları sürükleyerek de yapılır.</li>
+  <li><b>Kaydın sesi</b> yalnız o kaydı açar ya da kısar; <b>Sesi eşitle</b> en uygun seviyeyi kendisi bulur.</li>
+  <li><b>Gürültü kapısı, kompresör, EQ, Lo-Fi, chorus, delay, reverb</b> yalnız o kayda uygulanır. Efekti olan kaydın üstünde <b>FX</b> yazar.</li>
+</ul>
+<p>Ses dosyan hiç değişmez: efektleri sonra değiştirebilir ya da kaldırabilirsin. Dışa aktarmadaki <b>ham kayıt</b> seçeneği kaydı efektsiz verir.</p>
+<div class="tip"><b>Kayıtta ne duyduysan o kalır:</b> tonu olan bir kanalda kayıt yaparken efektli ses de kaydedilir. Sonradan ton değiştirmek eski kaydı değiştirmez. Bir kaydı yeni tonla duymak istersen kayda sağ tık &rarr; <b>Kayıttaki efekti kaldır</b>.</div>
+
+<a name="altlik"></a><h2>5. Altlık ekleme (ses dosyası ve YouTube)</h2>
+<h3>Ses dosyası</h3>
+<p><b>Ses dosyası ekle (altlık)</b> düğmesiyle davul, backing track gibi bir dosya ekle. MP3, WAV, M4A, FLAC, WMA, AIFF ve videoların sesi açılır. Birden fazla dosya seçebilirsin; her biri yeni bir kanala yerleşir. Dosyanın bir kopyası projeye alınır, orijinali silsen de proje bozulmaz.</p>
+<h3>YouTube</h3>
+<ol>
+  <li><b>YouTube</b> düğmesine bas ve video linkini yapıştır (panoda link varsa kendiliğinden gelir).</li>
+  <li>İlk seferde ücretsiz <b>yt-dlp</b> aracının indirilmesi istenir; bir kere iner.</li>
+  <li>Videonun sesi indirilir ve yeni bir kanala yerleşir; üstüne çalıp kaydedebilirsin.</li>
+</ol>
+<p class="muted">Yalnızca kullanma hakkın olan içerikle ya da kişisel çalışma için kullan.</p>
+
+<a name="efektler"></a><h2>6. Efektler ve tonlar</h2>
+<p><b>Efektler</b> sekmesinde gerçek pedal tahtası gibi bir ekran vardır. Ses soldan sağa, kablolar boyunca pedallardan geçer: GİRİŞ (gitar) &rarr; pedallar &rarr; ÇIKIŞ.</p>
+<h3>Hazır tonlar</h3>
+<p>Sol tarafta <b>ton tarayıcısı</b> var: <b>Bankalar</b> &middot; <b>Ton listesi</b> &middot; <b>Detaylar</b>. 86 hazır ton tarzlarına göre bankalarda gelir: Temiz, Blues, Rock, Metal, Solo, Funk, Caz, Country, Pop / Indie, Ambient, Deneysel. Bir tona tıklamak onu hemen çalar.</p>
+<ul>
+  <li>Yıldıza basarak tonu <b>Favoriler</b>'e ekle.</li>
+  <li>Üstteki arama kutusu ton adına, bankaya ve içindeki pedala göre arar ("delay" yazınca delay'li tonlar çıkar).</li>
+  <li><b>Yeni banka</b> ile kendi klasörünü aç; tona sağ tık &rarr; <b>Klasöre taşı</b>.</li>
+  <li>Sildiğin hazır tonları <b>Hazır tonlar</b> düğmesi geri getirir.</li>
+</ul>
+<h3>Kendi tonunu yapmak</h3>
+<ol>
+  <li><b>+ Pedal ekle</b>'ye bas. Pencerede pedalları türlerine göre gezebilir ya da arayabilirsin ("drive", "yankı", "funk").</li>
+  <li>Pedalın düğmelerini fareyle sürükle ya da üzerinde tekeri çevir. Çift tık düğmeyi varsayılana döndürür.</li>
+  <li>Pedalın ayak düğmesi pedalı açar/kapatır; oklarla sırasını değiştir, × ile çıkar.</li>
+  <li>Beğenince <b>Ton adı</b> kutusuna ad yaz ve <b>Kaydet</b>'e bas. Ton bütün projelerinde kullanılabilir.</li>
+</ol>
+<h3>Looper</h3>
+<p>Looper pedalı çaldığını kaydedip döngüde çalar: 1. basış kayıt, 2. basış döngüyü kapatıp çalar, sonraki basışlar üstüne kayıt / çal arasında geçer, çift basış durdurur. Klavyeden <span class="key">&nbsp;L&nbsp;</span> ve <span class="key">&nbsp;Shift+L&nbsp;</span>. Ton değiştirince döngü çalmaya devam eder: ritmi bir tonla kaydedip başka tonla solo atabilirsin.</p>
+<div class="tip"><b>Vızıltı / parazit mi var?</b> Her hazır tonun başında <b>Gürültü kapısı</b> vardır. Çalmadığın anlarda hâlâ vızıltı duyuyorsan o pedalın <b>Eşik</b> düğmesini biraz sağa çevir. Gitarın ses düğmesini sonuna kadar açık tutmak ve kabloları elektrik kablolarından uzak tutmak da parazit azaltır.</div>
+
+<a name="gecis"></a><h2>7. Ton geçişi (Pedalım)</h2>
+<p>Kayıt ekranında mikserin üstünde, işlemci ekranı gibi bir <b>ton göstergesi</b> vardır: ortada çalan ton, yanlarda önceki ve sonraki. Oklarla ya da <span class="key">&nbsp;&rarr;&nbsp;</span> / <span class="key">&nbsp;&larr;&nbsp;</span> tuşlarıyla tonlar arasında geçersin; geçiş tık sesi yapmaz.</p>
+<ol>
+  <li>Hangi tonlar arasında geçileceğini <b>Ayarlar &rarr; Ton geçişleri</b>'nden seçersin.</li>
+  <li>Soldaki listede tonun yanındaki <b>Ekle</b> onu sağdaki <b>Pedalım</b> listesine koyar.</li>
+  <li>Pedalım'da sırayı oklarla değiştir; çöp kutusu tonu pedaldan çıkarır (ton silinmez).</li>
+  <li>Her tona ayrı bir tuş verebilirsin. USB ayak pedalın (footswitch) tuş gönderiyorsa o tuşu ata.</li>
+</ol>
+<p>Kanala Guitar Rig, BIAS FX gibi bir plugin eklediysen o da listede tek bir ton gibi görünür. Aynı anda yalnızca biri çalar.</p>
+
+<a name="pluginler"></a><h2>8. Pluginler (Guitar Rig, BIAS FX...)</h2>
+<ol>
+  <li><b>Mikser</b> sekmesinde kanalı seç, sağdaki panelde <b>+ Plugin ekle</b>'ye bas.</li>
+  <li>Menüde: <b>Tonlarım</b> (kaydettiğin tonlar), <b>Programın pluginleri</b> (Gürültü kapısı, Kompresör, EQ, Chorus, Delay, Reverb) ve <b>Bilgisayardaki pluginler</b> (VST).</li>
+  <li>Pluginin adına tıklayınca kendi penceresi açılır. Yuvarlak ışık açar/kapatır, × slottan çıkarır.</li>
+</ol>
+<p>Her kanalda 5 plugin yeri vardır; ses yukarıdan aşağı geçer. Plugin bulunamıyorsa menüden <b>Plugin klasörü ekle...</b> ile pluginin bulunduğu klasörü göster.</p>
+<p class="muted">64-bit VST2 pluginleri desteklenir. VST3 ve synth (enstrüman) pluginleri desteklenmez.</p>
+
+<a name="mikser"></a><h2>9. Mikser</h2>
+<ul>
+  <li>Her kanalın ses seviyesi (fader), sağ-sol dengesi (pan), solo ve sustur düğmeleri vardır.</li>
+  <li><b>Ana çıkış</b> bütün kanalların toplamıdır. Seviye göstergesi kırmızıya ("KIRPIYOR") çıkıyorsa sesi biraz kıs. <b>Sustur</b> hoparlörü, metronomu ve canlı yayını birlikte susturur; dışa aktarmayı etkilemez, projeyi yeniden açınca ses açık gelir.</li>
+  <li>Kanal adına çift tıklayarak adını değiştirebilirsin. Son kanalın yanındaki <b>+ Kanal ekle</b> kartı yeni kanal açar.</li>
+</ul>
+
+<a name="video"></a><h2>10. Kamera ve video</h2>
+<ol>
+  <li>Kayıt ekranında <b>Kayıt durunca oluşacaklar</b> kartındaki <b>Kamera</b> düğmesiyle kamerayı aç. Birden fazla kamera varsa altından seç.</li>
+  <li>Kamera açıkken kayda basınca sesle birlikte video da çekilir.</li>
+  <li>Çalınca video sesle senkron oynar. Kanalların altında videonun film şeridi görünür.</li>
+  <li>Videoyu silmek için video şeridine tıklayıp <span class="key">&nbsp;Del&nbsp;</span> (ses kayıtları kalır).</li>
+</ol>
+<div class="tip"><b>İpucu:</b> Telefonun Android 14 ve üstüyse ve USB ayarlarında "Webcam" seçeneği varsa, telefonu kabloyla bağlayıp webcam olarak kullanabilirsin; programda normal kamera gibi görünür.</div>
+
+<h3>Canlı yayın</h3>
+<ol>
+  <li>Kayıt ekranında, kanalların altındaki <b>Canlı yayın</b> düğmesine bas ve platformu seç (YouTube, Twitch, Kick, Instagram, TikTok).</li>
+  <li>Platformun verdiği <b>yayın anahtarını</b> yapıştır; nerede bulunduğu pencerede yazar. Hesap şifren hiçbir zaman istenmez. Anahtarı kimseyle paylaşma: onunla senin kanalında yayın açılabilir.</li>
+  <li>Kamerayı aç. <b>Yayını dene (10 sn)</b> yayına çıkmadan kısa bir video çeker ve açar: ses ve görüntüyü kontrol et.</li>
+  <li><b>Yayını başlat</b>'a bas. İlk seferde ücretsiz FFmpeg programı indirilir. Yayına bütün kanallar, tonlar ve pluginler gider; metronom gitmez.</li>
+  <li>Yayındayken <b>Kaydet</b>'e basarsan kanalların altında bir <b>Canlı yayın</b> satırı açılır ve yayın da kaydedilir. İzlemek için çift tıkla; MP4'ü <b>Dışa aktar</b> ekranında <b>Canlı yayın kaydı</b> ile al.</li>
+</ol>
+<div class="tip"><b>İpucu:</b> İlk denemeni YouTube'da "Liste dışı" yayınla yap: takipçilerin görmez.</div>
+
+<a name="disaaktar"></a><h2>11. Dışa aktarma (paylaşma)</h2>
+<ol>
+  <li><b>Dışa aktar</b> sekmesine geç.</li>
+  <li>Ne istediğini seç:
+    <ul>
+      <li><b>Karışım:</b> bütün kanallar efektleri ve mikser ayarlarıyla tek bir dosyada (paylaşmak için bu).</li>
+      <li><b>Ayrı kanallar:</b> her kanal kendi dosyasında (başka programda karıştırmak için).</li>
+      <li><b>Sesli video (MP4):</b> kamera görüntüsü ve seçtiğin kanalların sesi; telefonda, YouTube'da, Instagram'da oynar.</li>
+      <li><b>Canlı yayın kaydı:</b> yayındayken kaydettiğin görüntü ve ses, izleyicilerin gördüğü gibi (MP4).</li>
+    </ul>
+  </li>
+  <li><b>Ses biçimi:</b> MP3 (küçük dosya) ya da WAV (kayıpsız). <b>Aralık:</b> tüm kayıt ya da cetvelde seçtiğin kısım.</li>
+  <li><b>Dışa aktar</b>'a bas; açılan pencerede dosya adlarını değiştirebilirsin. Dosyalar projenin export klasörüne yazılır.</li>
+</ol>
+<p><b>Son kontrol</b> kartı sesin yüksekliğini ve en yüksek tepesini gösterir; "kırpıyor" uyarısı çıkarsa mikserden sesi biraz kıs.</p>
+
+<a name="akort"></a><h2>12. Akort</h2>
+<ul>
+  <li><b>Akort</b> sekmesine geç ve teli tek başına çal. Akort pedalı gibi, bu ekran açıkken sesler kısılır.</li>
+  <li>Ortada nota adı, ibre de ne kadar pes ya da tiz olduğunu gösterir. Yeşil yanıp <b>Akortlu</b> yazınca tamam.</li>
+  <li>Pesse "teli sıkıştır", tizse "teli gevşet" yazar.</li>
+  <li>Akort düzenleri: Standart, Yarım ton pes, Drop D, Bir ton pes, Drop C, DADGAD, Open G, Open D ve Kromatik. Referans La 440 Hz'dir, değiştirilebilir.</li>
+</ul>
+
+<a name="ayarlar"></a><h2>13. Ayarlar</h2>
+<p>Sağ üstteki dişli simgesi <b>Ayarlar</b>'ı açar.</p>
+<ul>
+  <li><b>Kısayollar:</b> her işin tuşunu değiştirebilirsin (<b>Değiştir</b>'e bas, sonra yeni tuşa).</li>
+  <li><b>Dil:</b> Türkçe veya English. Seçince program aynı projeyle yeniden açılır.</li>
+  <li><b>Ton geçişleri:</b> Pedalım listesi (bkz. bölüm 7).</li>
+</ul>
+
+<a name="kisayollar"></a><h2>14. Klavye kısayolları</h2>
+<table cellspacing="0">
+  <tr><th>Tuş</th><th>Ne yapar</th></tr>
+  <tr><td><span class="key">&nbsp;Boşluk&nbsp;</span></td><td>Çal / durdur</td></tr>
+  <tr><td><span class="key">&nbsp;R&nbsp;</span></td><td>Kayıt başlat</td></tr>
+  <tr><td><span class="key">&nbsp;Home&nbsp;</span></td><td>Başa dön</td></tr>
+  <tr><td><span class="key">&nbsp;B&nbsp;</span></td><td>Seçili kanalda oynatma çizgisinden böl</td></tr>
+  <tr><td><span class="key">&nbsp;Del&nbsp;</span></td><td>Seçili kaydı ya da videoyu sil</td></tr>
+  <tr><td><span class="key">&nbsp;Ctrl+Z&nbsp;</span></td><td>Kayıtlardaki son düzenlemeyi geri al</td></tr>
+  <tr><td><span class="key">&nbsp;Ctrl+S&nbsp;</span></td><td>Projeyi kaydet</td></tr>
+  <tr><td><span class="key">&nbsp;M&nbsp;</span></td><td>Metronom aç / kapat</td></tr>
+  <tr><td><span class="key">&nbsp;&rarr;&nbsp;</span> / <span class="key">&nbsp;&larr;&nbsp;</span></td><td>Sonraki / önceki ton</td></tr>
+  <tr><td><span class="key">&nbsp;L&nbsp;</span></td><td>Looper: kayıt / çal / üstüne kayıt</td></tr>
+  <tr><td><span class="key">&nbsp;Shift+L&nbsp;</span></td><td>Looper: durdur</td></tr>
+  <tr><td><span class="key">&nbsp;Ctrl&nbsp;</span> + teker</td><td>Zaman çizelgesini yakınlaştır / uzaklaştır</td></tr>
+</table>
+<p class="muted">Bir yazı kutusundayken (BPM, kanal adı) tuşlar yazıya gider; kutunun dışına tıklayınca kısayollar yine çalışır.</p>
+
+<a name="sorunlar"></a><h2>15. Sorun giderme</h2>
+<h3>Hiç ses gelmiyor</h3>
+<ul>
+  <li>Sağ üstteki kutuda yeşil ışık var mı? Yoksa <b>Aygıtlar</b> &rarr; <b>Bağlan</b>.</li>
+  <li>Kanalın <b>K</b> düğmesi açık mı, girişi doğru mu? Aygıtlar ekranında gitarı çalınca hangi giriş oynuyor bak.</li>
+  <li>Başka bir program ses kartını tutuyor olabilir: kapatıp tekrar bağlan.</li>
+  <li>Akort ekranı açıkken sesler bilerek kısılır; başka ekrana geç.</li>
+</ul>
+<h3>Çaldığımı geç duyuyorum</h3>
+<p>ASIO4ALL kullan ve tampon boyutunu küçült (bölüm 3). Windows ses kartlarında gecikme doğal olarak daha fazladır.</p>
+<h3>Cızırtı, çıtırtı var</h3>
+<p>Tampon boyutunu bir kademe büyüt. Bilgisayarı "Yüksek performans" güç modunda kullan, ağır programları kapat.</p>
+<h3>Vızıltı / uğultu var</h3>
+<p>Tondaki <b>Gürültü kapısı</b> pedalının <b>Eşik</b> düğmesini sağa çevir. Gitarın ses düğmesini sonuna kadar aç, ses kartının giriş kazancını (gain) çok yüksek tutma, kabloları adaptör ve elektrik kablolarından uzak tut.</p>
+<h3>Plugin listede yok</h3>
+<p>Pluginin 64-bit VST2 (.dll) olduğundan emin ol; Mikser &rarr; + Plugin ekle &rarr; <b>Plugin klasörü ekle...</b> ile klasörünü göster.</p>
+<h3>YouTube'dan alınamadı</h3>
+<p>Link doğru ve video herkese açık mı kontrol et. YouTube değişiklik yaptığında aracın güncellenmesi gerekebilir: Belgeler\GuitarStudio\tools klasöründeki yt-dlp.exe dosyasını sil; bir sonraki seferde yenisi iner.</p>
+<h3>Kaydım nerede?</h3>
+<p>Projeler Belgeler\GuitarStudio altında kendi klasörlerinde durur. Aygıtlar ekranındaki <b>Proje klasörü</b> satırına tıklayınca klasör açılır. Ham kayıtlar audio, dışa aktarılanlar export, videolar video klasöründedir.</p>
+
+<a name="gelistirici"></a><h2>16. Geliştirici</h2>
+<table cellspacing="0">
+  <tr><td><b>Program</b></td><td>GuitarStudio &middot; gitar kayıt stüdyosu</td></tr>
+  <tr><td><b>Tasarım ve geliştirme</b></td><td>Alperen Yozcu</td></tr>
+  <tr><td><b>E-posta</b></td><td><a href="mailto:alperenyozcu@hotmail.com">alperenyozcu@hotmail.com</a></td></tr>
+</table>
+<p>Soru, öneri ya da bir hata bulduysan e-posta gönderebilirsin. Hata bildirirken ne yaptığını, ne beklediğini ve ne olduğunu yazarsan sorun çok daha hızlı çözülür.</p>
+<p class="muted">Kullanılan açık kaynak bileşenler: JAsioHost (LGPL), JNA (Apache 2.0), yt-dlp (Unlicense), Space Grotesk, Geist ve Space Mono yazı tipleri (SIL OFL), Material Icons (Apache 2.0). ASIO, Steinberg Media Technologies GmbH'nin ticari markasıdır.</p>
+
+</body>
+</html>

@@ -1,0 +1,3454 @@
+# GuitarStudio: English texts.
+# The program is written with Turkish texts; each pair below gives the English for one of them.
+# "tr:" is the text exactly as in the code (tr("...") or the pedal/tone data), "en:" its English.
+# {0}, {1}... are filled in by the program. \n is a line break. A missing pair shows the Turkish text.
+
+tr: Çalışıyor
+en: Running
+
+tr: Bağlı değil
+en: Not connected
+
+tr: yalnız çıkış
+en: output only
+
+tr: yalnız giriş
+en: input only
+
+tr: Bağlanıyor: {0}
+en: Connecting: {0}
+
+tr: Bağlanamadı: {0}
+en: Could not connect: {0}
+
+tr: Aygıt bulunamadı: {0}
+en: Device not found: {0}
+
+tr: Sürücü {0} Hz desteklemiyor
+en: The driver does not support {0} Hz
+
+tr: Örnekleme hızı değiştirilemedi: {0}
+en: Could not change the sample rate: {0}
+
+tr: Sürücüde en az 2 çıkış kanalı olmalı
+en: The driver needs at least 2 output channels
+
+tr: Sürücü yeniden başlatılamadı: {0}
+en: Could not restart the driver: {0}
+
+tr: Önce Aygıtlar ekranından ses kartına bağlan.
+en: Connect to a sound card on the Devices screen first.
+
+tr: -efekt
+en: -fx
+
+tr: Kayıt dosyası açılamadı: {0}
+en: Could not open the recording file: {0}
+
+tr: Kayda hazır kanal yok. Kanalın "K" düğmesine bas.
+en: No track is armed. Press the track's "R" button.
+
+tr: {0}: disk yetişemedi, {1} örnek kayboldu
+en: {0}: the disk could not keep up, {1} samples lost
+
+tr: {0} (efektli kayıt): {1}
+en: {0} (recording with effects): {1}
+
+tr: Kayıt {0}
+en: Take {0}
+
+tr: kanal
+en: track
+
+tr: Bu dosya okunamadı: {0}
+en: Could not read this file: {0}
+
+tr: Bu dosya biçimi açılamıyor: {0}
+en: This file format cannot be opened: {0}
+
+tr: Dosya açılamadı: {0}
+en: Could not open the file: {0}
+
+tr: Dosyada ses yok: {0}
+en: The file has no audio: {0}
+
+tr: Ses bölümü seçilemedi
+en: Could not select the audio stream
+
+tr: Bu dosyanın sesi çözülemiyor: {0}
+en: The audio of this file cannot be decoded: {0}
+
+tr: Çıkış biçimi ayarlanamadı
+en: Could not set the output format
+
+tr: Bozuk ses biçimi: {0}
+en: Broken audio format: {0}
+
+tr: Dosya okunurken hata: {0}
+en: Error while reading the file: {0}
+
+tr: Dosyada ses bulunamadı: {0}
+en: No audio found in the file: {0}
+
+tr: MP3 dosyası oluşturulamadı
+en: Could not create the MP3 file
+
+tr: MP3 kodlayıcı bulunamadı (Windows 8 veya yenisi gerekir)
+en: MP3 encoder not found (Windows 8 or newer is needed)
+
+tr: Ses biçimi MP3 kodlayıcıya uymadı
+en: The audio format does not fit the MP3 encoder
+
+tr: MP3 kodlayıcı başlatılamadı
+en: Could not start the MP3 encoder
+
+tr: MP3 dosyası tamamlanamadı
+en: Could not finish the MP3 file
+
+tr: MP3 yazılamadı
+en: Could not write the MP3
+
+tr: WAV dosyası değil: {0}
+en: Not a WAV file: {0}
+
+tr: Bozuk WAV başlığı
+en: Broken WAV header
+
+tr: Desteklenmeyen WAV biçimi: {0} bit
+en: Unsupported WAV format: {0} bit
+
+tr: WAV dosyasında veri bulunamadı
+en: No data found in the WAV file
+
+tr: Ses aygıtları listelenemedi
+en: Could not list the sound devices
+
+tr: Bu aygıtın çıkışı yok
+en: This device has no output
+
+tr: Çıkış açılamadı ({0})
+en: Could not open the output ({0})
+
+tr: Giriş açılamadı ({0})
+en: Could not open the input ({0})
+
+tr: Aygıt bulunamadı
+en: Device not found
+
+tr: Aygıt açılamadı
+en: Could not open the device
+
+tr: Giriş başlatılamadı
+en: Could not start the input
+
+tr: Çıkış başlatılamadı
+en: Could not start the output
+
+tr: Giriş okunamadı
+en: Could not read the input
+
+tr: {0} · sol
+en: {0} · left
+
+tr: {0} · sağ
+en: {0} · right
+
+tr: Kaydet
+en: Save
+
+tr: {0} kanalı silindi.
+en: Track {0} deleted.
+
+tr: ASIO köprüsü (lib\jasiohost64.dll) yüklenemedi. Windows ses aygıtları yine kullanılabilir.\n\n
+en: The ASIO bridge (lib\jasiohost64.dll) could not be loaded. Windows sound devices can still be used.\n\n
+
+tr: Programı run.bat ile başlat; dosya lib klasöründe olmalı.\n
+en: Start the program with run.bat; the file must be in the lib folder.\n
+
+tr: Program 64-bit Java ile çalışmalı.
+en: The program must run on 64-bit Java.
+
+tr: Proje açılamadı: {0}
+en: Could not open the project: {0}
+
+tr: Projesiz çalıyorsun: kayıtlar saklanmaz. Beğendiğin bir kayıt olursa Ctrl+S ile projeye çevir.
+en: You are playing without a project: recordings are not kept. If you like a take, turn it into a project with Ctrl+S.
+
+tr: Media Foundation başlatılamadı
+en: Could not start Media Foundation
+
+tr:  (hata 0x%08X)
+en:  (error 0x%08X)
+
+tr: KAYIT
+en: REC
+
+tr: ÇALIYOR
+en: PLAYING
+
+tr: ÜSTÜNE KAYIT
+en: OVERDUB
+
+tr: DURDU
+en: STOPPED
+
+tr: BOŞ
+en: EMPTY
+
+tr: Ton: {0}
+en: Tone: {0}
+
+tr: Bu dosya bir VST2 plugini değil: {0}
+en: This file is not a VST2 plugin: {0}
+
+tr: {0} bir enstrüman (synth), efekt değil.
+en: {0} is an instrument (synth), not an effect.
+
+tr: {0} desteklenmeyen eski bir plugin.
+en: {0} is an old plugin that is not supported.
+
+tr: {0} hazırlanamadı: {1}
+en: {0} could not be prepared: {1}
+
+tr: Serbest çalış
+en: Free play
+
+tr: Gitar
+en: Guitar
+
+tr: {0}: video dosyası bulunamadı
+en: {0}: video file not found
+
+tr: plugin bulunamadı: {0}
+en: plugin not found: {0}
+
+tr: Ses kartı
+en: Sound card
+
+tr: Ses aygıtı bulunamadı
+en: No sound device found
+
+tr: ASIO: en düşük gecikme. Windows: ASIO'su olmayan her ses kartı (daha fazla gecikme).
+en: ASIO: lowest latency. Windows: any sound card without ASIO (more latency).
+
+tr: Sürücü
+en: Driver
+
+tr: Bağlan
+en: Connect
+
+tr: Bağlantıyı kes
+en: Disconnect
+
+tr: Örnekleme hızı
+en: Sample rate
+
+tr: Gecikme (gidiş-dönüş)
+en: Latency (round trip)
+
+tr: ASIO panelini aç (tampon boyutu)
+en: Open the ASIO panel (buffer size)
+
+tr: Önce ASIO sürücüsüne bağlan.
+en: Connect to an ASIO driver first.
+
+tr: Gecikmeyi ASIO4ALL panelinden "ASIO Buffer Size" ile ayarla: 64-128 örnek çalarken gecikme hissettirmez. Cızırtı olursa bir kademe büyüt.
+en: Set the latency in the ASIO4ALL panel with "ASIO Buffer Size": at 64-128 samples you will not feel any delay while playing. If it crackles, go one step bigger.
+
+tr: Tampon
+en: Buffer
+
+tr: Windows ses aygıtı (WASAPI): ASIO'su olmayan her kart çalışır, diğer programların sesi de kesilmez. 
+en: Windows sound device (WASAPI): any card without ASIO works, and other programs keep their sound. 
+
+tr: Windows kendi tamponunu eklediği için gecikme ASIO'dan fazladır (30-45 ms). Gitarı bilgisayardan dinleyerek çalacaksan ASIO4ALL'ı seç.
+en: Windows adds its own buffer, so the latency is higher than with ASIO (30-45 ms). If you will listen to your guitar through the computer while playing, choose ASIO4ALL.
+
+tr: Ses kartı (ASIO)
+en: Sound card (ASIO)
+
+tr: Ses kartı (Windows)
+en: Sound card (Windows)
+
+tr: Girişler
+en: Inputs
+
+tr: Gitarı tak ve tel çal: hangi giriş oynuyorsa kanalın girişini o yap.
+en: Plug in the guitar and play a string: set the track's input to the one that moves.
+
+tr: Kartta Inst / Hi-Z düğmesi varsa aç. Mikrofon açıkken hoparlörden dinleme, ses döner ve öter: kulaklık tak.
+en: If the card has an Inst / Hi-Z switch, turn it on. With a microphone on, do not listen through speakers, the sound feeds back and howls: use headphones.
+
+tr: Çıkış
+en: Output
+
+tr: Kayıt zamanlaması
+en: Recording timing
+
+tr: Altlığa eşlik ederek kaydederken ses kartının gecikmesi kadar geç kalırsın. 
+en: When you record along with a backing track, you are late by the sound card's latency. 
+
+tr: Program sürücünün bildirdiği gecikmeyi kayıttan otomatik siler. Kayıtlar hâlâ kaymış duyuluyorsa buradan ince ayar yap.
+en: The program removes the latency the driver reports from every take automatically. If takes still sound shifted, fine-tune it here.
+
+tr: Yaz ya da üzerinde tekeri çevir (0,5 ms adım)
+en: Type, or turn the wheel over it (0.5 ms steps)
+
+tr: Ek düzeltme (ms)
+en: Extra correction (ms)
+
+tr: Artı değer: kayıtlar daha erkene kayar. Eksi değer: daha geçe kayar.
+en: Positive value: takes move earlier. Negative value: they move later.
+
+tr: Metronom
+en: Metronome
+
+tr: Ses seviyesi
+en: Volume
+
+tr: Proje klasörü
+en: Project folder
+
+tr: Tıkla: klasörü aç
+en: Click: open the folder
+
+tr: Tam yol için Proje menüsünden "Proje klasörünü aç".
+en: For the full path, use "Open project folder" in the Project menu.
+
+tr: Ses aygıtı bulunamadı. ASIO4ALL'ı kur (asio4all.org) veya Windows ses ayarlarına bak.
+en: No sound device found. Install ASIO4ALL (asio4all.org) or check the Windows sound settings.
+
+tr: Bağlı
+en: Connected
+
+tr: Durum: {0}
+en: Status: {0}
+
+tr: Sürücü {0} Hz çalışıyor: büyük ihtimalle Bluetooth kulaklık seçili. ASIO panelini aç, Bluetooth/Hands-Free aygıtını kapat, ses kartını veya bilgisayarın ses girişini aç.
+en: The driver runs at {0} Hz: most likely Bluetooth headphones are selected. Open the ASIO panel, turn off the Bluetooth/Hands-Free device and turn on the sound card or the computer's audio input.
+
+tr: {0} örnek tampon · {1} kHz
+en: {0} sample buffer · {1} kHz
+
+tr: Giriş {0} ms + çıkış {1} ms (sürücünün bildirdiği). Program ek gecikme eklemez.
+en: Input {0} ms + output {1} ms (reported by the driver). The program adds no extra latency.
+
+tr: Giriş {0} ms + çıkış {1} ms (Windows ses aygıtı, WASAPI)
+en: Input {0} ms + output {1} ms (Windows sound device, WASAPI)
+
+tr:  (Çıkış {0}-{1})
+en:  (Output {0}-{1})
+
+tr: Sürücüye bağlanınca girişler burada görünür.
+en: The inputs show up here once you connect to a driver.
+
+tr: Giriş {0}
+en: Input {0}
+
+tr: KIRPIYOR
+en: CLIPPING
+
+tr:  dB
+en:  dB
+
+tr: {0} örnek
+en: {0} samples
+
+tr: Ton açık
+en: Tone on
+
+tr: Tonlarım
+en: My tones
+
+tr: Tıkla: seçili kanalda çal · sağ tık: diğerleri
+en: Click: play on the selected track · right click: more
+
+tr: Yeni ton
+en: New tone
+
+tr: Seçili kanala boş bir ton başlat (kapı, amfi, kabin)
+en: Start an empty tone on the selected track (gate, amp, cabinet)
+
+tr: Klasör
+en: Folder
+
+tr: Yeni klasör: tonlarını grupla (tonlar klasörsüz de kalabilir)
+en: New folder: group your tones (tones can also stay outside folders)
+
+tr: Hazır tonlar: silinen hazır tonları geri getir
+en: Factory tones: bring back the factory tones you deleted
+
+tr: Hazır tonların hepsi zaten listede.
+en: All factory tones are already in the list.
+
+tr: {0} hazır ton geri getirildi.
+en: {0} factory tones brought back.
+
+tr: Ton ya da klasör adına göre ara (Esc: temizle)
+en: Search by tone or folder name (Esc: clear)
+
+tr: Ton ara...
+en: Search tones...
+
+tr: Boş: tona sağ tıkla → Klasöre taşı
+en: Empty: right click a tone → Move to folder
+
+tr: Kayıtlı ton yok. "Hazır tonlar" ile örnekleri geri getir.
+en: No saved tones. Bring back the examples with "Factory tones".
+
+tr: "{0}" ile eşleşen ton yok.
+en: No tone matches "{0}".
+
+tr: Tıkla: aç / kapat · sağ tık: adlandır, sil
+en: Click: open / close · right click: rename, delete
+
+tr: Yeniden adlandır...
+en: Rename...
+
+tr: Klasörün yeni adı:
+en: New name of the folder:
+
+tr: "{0}" adında bir klasör zaten var.
+en: A folder named "{0}" already exists.
+
+tr: Klasörü sil (tonlar kalır)
+en: Delete folder (tones stay)
+
+tr: "{0}" klasörü silinsin mi?\nİçindeki tonlar silinmez, klasörsüz olarak listede kalır.
+en: Delete the folder "{0}"?\nThe tones in it are not deleted, they stay in the list without a folder.
+
+tr: Klasörü sil
+en: Delete folder
+
+tr: Yeni klasörün adı:
+en: Name of the new folder:
+
+tr: geçişte yok
+en: not in switching
+
+tr: {0} pedal
+en: {0} pedals
+
+tr:  · klasör: {0}
+en:  · folder: {0}
+
+tr:  · tıkla: çal · sağ tık: adlandır, klasöre taşı, sil
+en:  · click: play · right click: rename, move to folder, delete
+
+tr: Seçili kanalda çal
+en: Play on the selected track
+
+tr: Tonun yeni adı:
+en: New name of the tone:
+
+tr: "{0}" adında bir ton zaten var.
+en: A tone named "{0}" already exists.
+
+tr: Klasöre taşı
+en: Move to folder
+
+tr: Yeni klasör...
+en: New folder...
+
+tr: Klasörden çıkar
+en: Remove from folder
+
+tr: Yukarı taşı (sıra)
+en: Move up (order)
+
+tr: Aşağı taşı (sıra)
+en: Move down (order)
+
+tr: Sil
+en: Delete
+
+tr: "{0}" tonu listeden silinsin mi?\n(Kanallarda çalan kopyası kalır.)
+en: Remove the tone "{0}" from the list?\n(The copy playing on tracks stays.)
+
+tr: Tonu sil
+en: Delete tone
+
+tr: Önce bir kanal ekle.
+en: Add a track first.
+
+tr: "{0}" tonundaki değişiklikler kaydedilmedi. Yine de geçilsin mi?
+en: The changes to the tone "{0}" are not saved. Switch anyway?
+
+tr: Kaydedilmemiş değişiklik
+en: Unsaved changes
+
+tr: Yeni ton başladı: pedal ekle, düğmeleri çevir, sonra Kaydet.
+en: New tone started: add pedals, turn the knobs, then Save.
+
+tr: Efektler
+en: Effects
+
+tr: Pedallardan ton yaz ve kaydet. Kaydettiğin tonlar arasında Kayıt ekranındaki oklarla ya da kısayollarla geçersin.
+en: Build a tone from pedals and save it. Switch between your saved tones with the arrows on the Record screen or with shortcuts.
+
+tr: Tonun adı (Kaydet'e basınca bu adla kaydedilir)
+en: Name of the tone (Save stores it under this name)
+
+tr: Bu adla Tonlarım'a kaydet (aynı adda ton varsa üstüne yazar)
+en: Save to My tones under this name (overwrites a tone with the same name)
+
+tr: Yeni olarak kaydet
+en: Save as new
+
+tr: Kopya olarak kaydet: eskisi kalır
+en: Save as a copy: the old one stays
+
+tr: Tonun tamamını kapat / aç (bypass)
+en: Turn the whole tone off / on (bypass)
+
+tr: Kanal
+en: Track
+
+tr: Ton adı
+en: Tone name
+
+tr: Temizle
+en: Clear
+
+tr: Tonu kanaldan kaldır: gitar temiz (efektsiz) çalar. Ton Tonlarım'da kalır.
+en: Remove the tone from the track: the guitar plays clean (no effects). The tone stays in My tones.
+
+tr: Ses soldan sağa, kablolar boyunca akar: girişten ilk pedala, oradan sonrakine. Düğme: sürükle veya teker · çift tık: varsayılan · ayak düğmesi: aç/kapat.
+en: The sound flows left to right along the cables: from the input to the first pedal, from there to the next. Knob: drag or wheel · double click: default · footswitch: on/off.
+
+tr: Kaydedilecek ton yok: önce soldan bir ton seç veya "Yeni ton".
+en: No tone to save: pick a tone on the left first, or "New tone".
+
+tr: Tonu kaydet
+en: Save tone
+
+tr: "{0}" adında bir ton var. Üstüne yazılsın mı?
+en: A tone named "{0}" already exists. Overwrite it?
+
+tr: Ton kaydedildi: {0} ({1})
+en: Tone saved: {0} ({1})
+
+tr: Klasörsüz (Tonlarım)
+en: No folder (My tones)
+
+tr: Klasör (yeni bir ad yazarsan klasör oluşur)
+en: Folder (type a new name to create a folder)
+
+tr: Bu kanalda ton yok.
+en: No tone on this track.
+
+tr: ● Kaydedilmemiş değişiklik var
+en: ● Unsaved changes
+
+
+tr: Tonlarım'da değil: Kaydet'e bas
+en: Not in My tones: press Save
+
+tr: Ton yok
+en: No tone
+
+tr: Ton kapalı
+en: Tone off
+
+tr: Kanal yok
+en: No track
+
+tr: {0} kanalında ton yok
+en: No tone on track {0}
+
+tr: Önce Kayıt ekranından bir kanal ekle.
+en: Add a track on the Record screen first.
+
+tr: Soldan hazır bir ton seç ya da "Yeni ton" ile boş başla. Ton, kanalın ilk boş plugin slotuna girer.
+en: Pick a factory tone on the left, or start empty with "New tone". The tone goes into the track's first free plugin slot.
+
+tr: + Pedal ekle
+en: + Add pedal
+
+tr: Pedal seç: her pedalın resmi ve ne yaptığı (her zamanki sırasına girer, oklarla taşırsın)
+en: Pick a pedal: a picture of each pedal and what it does (it goes to its usual place, move it with the arrows)
+
+tr: Ton
+en: Tone
+
+tr: kanallar
+en: tracks
+
+tr: Ham (plugin, seviye, pan yok)
+en: Raw (no plugins, level or pan)
+
+tr: Pluginler ve mikser ayarlarıyla
+en: With plugins and mixer settings
+
+tr: Tüm kayıt
+en: Whole recording
+
+tr: Seçili aralık (cetvelde sürükle)
+en: Selected range (drag on the ruler)
+
+tr: Dışa aktar
+en: Export
+
+tr: Sesli video (MP4)
+en: Video with sound (MP4)
+
+tr: Videonun sesi ayrı
+en: Video's sound separately
+
+tr: Sessiz video (MP4)
+en: Silent video (MP4)
+
+tr: MP3 ya da WAV miksaj, ham kanal dosyaları ya da sesli video. Dosya adlarını dışa aktarırken değiştirebilirsin.
+en: MP3 or WAV mix, raw track files or a video with sound. You can rename the files while exporting.
+
+tr: Karışım
+en: Mix
+
+tr: Tüm kanallar, pluginler ve mikser ayarlarıyla, tek stereo dosya
+en: All tracks, with plugins and mixer settings, one stereo file
+
+tr: Ayrı kanallar
+en: Separate tracks
+
+tr: Her kanal kendi dosyasında (başka programda karıştırmak için)
+en: Each track in its own file (to mix in another program)
+
+tr: {0} için çıktılar
+en: Outputs for {0}
+
+tr: Her kanal için bir dosya: {0}\01-..., 02-..., ...
+en: One file per track: {0}\01-..., 02-..., ...
+
+tr: Video (MP4)
+en: Video (MP4)
+
+tr: Kamera kaydı ve seçtiğin kanalların sesi, senkron (H.264 + AAC)
+en: The camera recording and the sound of the tracks you pick, in sync (H.264 + AAC)
+
+tr: Videoya eklenecek kanallar
+en: Tracks in the video's sound
+
+tr: Video çıktıları
+en: Video outputs
+
+tr: Görüntü ve seçili kanalların sesi tek dosyada, senkron
+en: Picture and the sound of the selected tracks in one file, in sync
+
+tr: Seçili kanalların sesi, videonun ilk karesiyle aynı anda başlar: başka programda videoyla yan yana koyunca kayma olmaz
+en: The sound of the selected tracks, starting with the video's first frame: put it next to the video in another program and nothing drifts
+
+tr: Kameranın görüntüsü, sessiz (kaydedilen dosyanın kopyası)
+en: The camera's picture, silent (a copy of the recorded file)
+
+tr: , {0} sn
+en: , {0} s
+
+tr: Henüz video yok
+en: No video yet
+
+tr: Kayıt ekranında kamerayı aç ve kaydet: kayıtla birlikte video çekilir.
+en: Turn on the camera on the Record screen and record: a video is filmed along with the take.
+
+tr: Üç çıktı da videonun ilk karesinden başlar, aynı uzunluktadır. Ses pluginler ve mikser ayarlarıyla; Aralık seçimi videoya uygulanmaz.
+en: All three outputs start at the video's first frame and have the same length. Sound with plugins and mixer settings; the Range choice does not apply to video.
+
+tr: -ses
+en: -sound
+
+tr: -sessiz
+en: -silent
+
+tr: Son kontrol
+en: Final check
+
+tr: Süre
+en: Time
+
+tr: Ses yüksekliği
+en: Loudness
+
+tr: En yüksek tepe
+en: Highest peak
+
+tr: Aralık
+en: Range
+
+tr: MP3: küçük, her yerde çalar · WAV: kayıpsız, başka programda işlemek için
+en: MP3: small, plays everywhere · WAV: lossless, for working on it in another program
+
+tr: MP3: 320 en iyi ses, 128 en küçük dosya · WAV: 24 bit stüdyo, 16 bit CD
+en: MP3: 320 best sound, 128 smallest file · WAV: 24 bit studio, 16 bit CD
+
+tr: Ses biçimi ve kalitesi
+en: Audio format and quality
+
+tr: Klasör seç
+en: Choose folder
+
+tr: Dışa aktarma klasörünü seç
+en: Choose the export folder
+
+tr: Klasörü seç
+en: Choose folder
+
+tr: Bir çıktı seç
+en: Choose an output
+
+tr: ölçülüyor...
+en: measuring...
+
+tr: sessiz
+en: silent
+
+tr:   (kırpıyor!)
+en:   (clipping!)
+
+tr: Dışa aktarılacak video yok. Kayıt ekranında kamerayı açıp kaydet.
+en: No video to export. Turn on the camera on the Record screen and record.
+
+tr: Dışa aktarılacak kayıt yok.
+en: Nothing recorded to export.
+
+tr: Kanal {0} · {1}
+en: Track {0} · {1}
+
+tr: Sesli video
+en: Video with sound
+
+tr: Videonun sesi
+en: Video's sound
+
+tr: Sessiz video
+en: Silent video
+
+tr: Dışa aktarılıyor...
+en: Exporting...
+
+tr: Yazıldı ({0}): {1}
+en: Written ({0}): {1}
+
+tr: Dosya adlarını değiştirebilirsin. Klasör: {0}
+en: You can rename the files. Folder: {0}
+
+tr: Ad boş olamaz
+en: The name cannot be empty
+
+tr: Bu adda bir dosya var: üzerine yazılır
+en: A file with this name exists: it will be overwritten
+
+tr:  
+en:  
+
+tr: Vazgeç
+en: Cancel
+
+tr: Dosya adları
+en: File names
+
+tr: {0} için bir ad yaz.
+en: Type a name for {0}.
+
+tr: "{0}" iki kez kullanılmış: her dosyaya ayrı bir ad ver.
+en: "{0}" is used twice: give each file its own name.
+
+tr: Tüm dosyalar
+en: All files
+
+tr: *.*
+en: *.*
+
+tr: Ses kartı bağlı değil
+en: Sound card not connected
+
+tr:  kHz · 32-bit kayıt · 
+en:  kHz · 32-bit recording · 
+
+tr: Silinecek kayıt seçili değil: önce kayda tıkla.
+en: No take selected to delete: click a take first.
+
+tr: Metronom açık
+en: Metronome on
+
+tr: Metronom kapalı
+en: Metronome off
+
+tr: Yeni kanal ekle
+en: Add a new track
+
+tr: Kanal ekle
+en: Add track
+
+tr:  · Dosya
+en:  · File
+
+tr: Seç (çift tık: yeniden adlandır)
+en: Select (double click: rename)
+
+tr: Sustur
+en: Mute
+
+tr: Solo
+en: Solo
+
+tr: Kayda hazır
+en: Armed
+
+tr: Hazır değil
+en: Not armed
+
+tr: Kayda hazırla (K)
+en: Arm for recording (R)
+
+tr: Ana çıkış
+en: Main output
+
+tr: Stereo Master
+en: Stereo Master
+
+tr: Stereo · Windows
+en: Stereo · Windows
+
+tr: Çıkış {0}-{1}
+en: Output {0}-{1}
+
+tr: Kanal seçili değil
+en: No track selected
+
+tr: Seçili kanal ayarları ve efekt zinciri
+en: Settings and effect chain of the selected track
+
+tr: Ad
+en: Name
+
+tr: Giriş (ses kartı kanalı)
+en: Input (sound card channel)
+
+tr: Giriş (ASIO kanalı)
+en: Input (ASIO channel)
+
+tr: Çalarken kendimi duyayım
+en: Let me hear myself while playing
+
+tr: Kayda hazırken girişi doğrudan kulaklığa gönderir (ses kartı tamponu kadar gecikme)
+en: When armed, sends the input straight to the headphones (delay of the sound card buffer)
+
+tr: Kanalı sil
+en: Delete track
+
+tr: + Kanal ekle
+en: + Add track
+
+tr: Pluginler
+en: Plugins
+
+tr: + Plugin ekle
+en: + Add plugin
+
+tr: Bilgisayardaki pluginler (Guitar Rig, BIAS FX...) ve programın kendi efektleri
+en: Plugins on this computer (Guitar Rig, BIAS FX...) and the program's own effects
+
+tr: + Ekle
+en: + Add
+
+tr: Bu slota plugin ekle
+en: Add a plugin to this slot
+
+tr: Kapalı (bypass). Açmak için tıkla
+en: Off (bypass). Click to turn on
+
+tr: Açık. Kapatmak (bypass) için tıkla
+en: On. Click to turn off (bypass)
+
+tr: Programın efekti
+en: The program's effect
+
+tr:   ·  tıkla: pencereyi aç  ·  sağ tık: taşı, kapat, çıkar
+en:   ·  click: open window  ·  right click: move, turn off, remove
+
+tr: Pencereyi aç
+en: Open window
+
+tr: Slottan çıkar
+en: Remove from slot
+
+tr: Aç
+en: Turn on
+
+tr: Kapat (bypass)
+en: Turn off (bypass)
+
+tr: Yukarı taşı
+en: Move up
+
+tr: Aşağı taşı
+en: Move down
+
+tr: Tonlarım (Efektler ekranı)
+en: My tones (Effects screen)
+
+tr: Bu kanalda zaten bir ton var: değiştirmek için tona tıkla
+en: This track already has a tone: click the tone to change it
+
+tr: Kayıtlı ton yok
+en: No saved tones
+
+tr: Ton ekle
+en: Add tone
+
+tr: Programın pluginleri
+en: The program's plugins
+
+tr: Bilgisayardaki pluginler (VST)
+en: Plugins on this computer (VST)
+
+tr: Taranıyor...
+en: Scanning...
+
+tr: Bulunamadı: aşağıdan klasör ekle
+en: None found: add a folder below
+
+tr: Plugin klasörü ekle...
+en: Add plugin folder...
+
+tr: VST plugin klasörünü seç
+en: Choose the VST plugin folder
+
+tr: Klasör eklendi, taranıyor: {0}
+en: Folder added, scanning: {0}
+
+tr: Yeniden tara
+en: Scan again
+
+tr: Pluginler taranıyor...
+en: Scanning plugins...
+
+tr: Orta
+en: Center
+
+tr: {0} sol
+en: {0} left
+
+tr: {0} sağ
+en: {0} right
+
+tr: Gitarın sesi buradan girer (ses kartı girişi)
+en: The guitar's sound comes in here (sound card input)
+
+tr: Buradan kanalın sesine (miksere) gider
+en: From here it goes on to the track's sound (the mixer)
+
+tr: GİRİŞ
+en: INPUT
+
+tr: ÇIKIŞ
+en: OUTPUT
+
+tr: gitar
+en: guitar
+
+tr: mikser
+en: mixer
+
+tr: Dinamik
+en: Dynamics
+
+tr: Perde
+en: Pitch
+
+tr: Filtre
+en: Filter
+
+tr: Kazanç
+en: Gain
+
+tr: Drive
+en: Drive
+
+tr: Amfi
+en: Amp
+
+tr: EQ
+en: EQ
+
+tr: Deneysel
+en: Experimental
+
+tr: Modülasyon
+en: Modulation
+
+tr: Zaman
+en: Time
+
+tr: Looper
+en: Looper
+
+tr: Ekle
+en: Add
+
+tr: Pedal ekle
+en: Add pedal
+
+tr: Pedallar
+en: Pedals
+
+tr: {0} pedal · seç, incele, ekle
+en: {0} pedals · pick, look, add
+
+tr: Ada, türe ya da sese göre: "drive", "yankı", "funk"...
+en: By name, kind or sound: "drive", "echo", "funk"...
+
+tr: Pedal ara...
+en: Search pedals...
+
+tr: "{0}" ile eşleşen pedal yok.
+en: No pedal matches "{0}".
+
+tr: zincirde
+en: in chain
+
+tr: Düğmeleri çevirip deneyebilirsin (burada ses çıkmaz)
+en: You can turn the knobs to try them (no sound here)
+
+tr: Düğmeler
+en: Knobs
+
+tr: Zincirdeki yeri
+en: Place in the chain
+
+tr: Sık duyulduğu tarzlar
+en: Styles you often hear it in
+
+tr: Bir tane daha ekle
+en: Add another one
+
+tr:    ·   başta {0}
+en:    ·   default {0}
+
+tr: Sola taşı (önce çalar)
+en: Move left (plays earlier)
+
+tr: Sağa taşı (sonra çalar)
+en: Move right (plays later)
+
+tr: Pedalı çıkar
+en: Remove pedal
+
+tr:  · sürükle / teker · çift tık: varsayılan
+en:  · drag / wheel · double click: default
+
+tr: Ayak düğmesi: kayıt › çal › üstüne kayıt · çift bas: durdur (klavye: {0})
+en: Footswitch: record › play › overdub · double press: stop (keyboard: {0})
+
+tr: Ayak düğmesi: pedalı aç / kapat
+en: Footswitch: turn the pedal on / off
+
+tr: sn
+en: s
+
+tr: Durdur (döngü kalır) · {0}
+en: Stop (the loop stays) · {0}
+
+tr: Son katmanı geri al (tekrar basınca geri gelir)
+en: Undo the last layer (press again to bring it back)
+
+tr: Döngüyü sil
+en: Delete the loop
+
+tr: Varsayılan
+en: Default
+
+tr: Sürükle: değiştir  ·  Çift tık: varsayılan
+en: Drag: change  ·  Double click: default
+
+tr: Gösterilen videoyu sil (MP4 dosyası da silinir, ses kalır)
+en: Delete the video shown (the MP4 file is deleted too, the sound stays)
+
+tr: Video
+en: Video
+
+tr: Kanaldaki tonu kaldır: gitar temiz (efektsiz) çalar. Ton Tonlarım'da kalır.
+en: Remove the tone from the track: the guitar plays clean (no effects). The tone stays in My tones.
+
+tr: Mikser
+en: Mixer
+
+tr: Kanalın sesini aç
+en: Unmute track
+
+tr: Kanalın sesini kapat
+en: Mute track
+
+tr: Ana çıkışın sesini aç
+en: Unmute main output
+
+tr: Ana çıkışın sesini kapat (canlı yayın da susar)
+en: Mute main output (also silences the live stream)
+
+tr: Hızlı seviye dengesi
+en: Quick level balance
+
+tr: Ton: {0} (değiştir)
+en: Tone: {0} (change)
+
+tr: Efektler ekranında düzenle...
+en: Edit on the Effects screen...
+
+tr: Giriş seviyesi
+en: Input level
+
+tr: En yüksek vuruşta -12 ile -6 dB arası ideal. Kırmızı yanıyorsa ses kartındaki GAIN düğmesini kıs.
+en: Between -12 and -6 dB on the loudest hit is ideal. If it lights red, turn down the GAIN knob on the sound card.
+
+tr: Kayıt durunca oluşacaklar
+en: After recording stops
+
+tr: Kayda hazır kanal
+en: Armed track
+
+tr: Proje dosyası
+en: Project file
+
+tr: Değiştir
+en: Change
+
+tr: Ayarlar ekranında kısayolları değiştir
+en: Change shortcuts on the Settings screen
+
+tr: Kısayollar
+en: Shortcuts
+
+tr: Yakınlaştır
+en: Zoom
+
+tr: Ctrl+Teker
+en: Ctrl+Wheel
+
+tr: Kapalı
+en: Off
+
+tr: Kamera açıkken kayıtla birlikte video da çekilir. Videoyu Dışa aktar ekranından sesle birlikte alırsın.
+en: With the camera on, a video is filmed along with the take. Get the video with sound on the Export screen.
+
+tr: Kamera
+en: Camera
+
+tr: Kayıtta canlı görüntü, çalarken kaydedilen video (sesle aynı anda)
+en: Live picture while recording, the recorded video while playing (in sync with the sound)
+
+tr: Sonraki kayıtta oluşacak video dosyası
+en: The video file the next take will create
+
+tr: Kamera bulunamadı. Kamerayı tak (veya başka programda açıksa kapat) ve tekrar dene.
+en: Camera not found. Plug in the camera (or close it if another program uses it) and try again.
+
+tr: Açılıyor...
+en: Opening...
+
+tr: Açık
+en: On
+
+tr: Video açılıyor...
+en: Opening video...
+
+tr: Kamera açılıyor...
+en: Opening camera...
+
+tr: Görüntü bekleniyor...
+en: Waiting for picture...
+
+tr:  · oynatılıyor
+en:  · playing
+
+tr: Master Stereo
+en: Master Stereo
+
+tr:  (Giriş {0})
+en:  (Input {0})
+
+tr: Yok: kanalda K'ye bas
+en: None: press R on a track
+
+tr: {0} kanal
+en: {0} tracks
+
+tr: giriş yok
+en: no input
+
+tr:  · K açık
+en:  · R on
+
+tr: , dinleme kapalı
+en: , monitoring off
+
+tr:  · K kapalı
+en:  · R off
+
+tr: Değiştir'e bas, sonra yeni tuşa (veya Ctrl/Shift/Alt ile birlikte). Esc: vazgeç.
+en: Press Change, then the new key (or with Ctrl/Shift/Alt). Esc: cancel.
+
+tr: Dil
+en: Language
+
+tr: Programın dili. Değiştirince GuitarStudio projeyi kaydedip yeniden açılır.
+en: The program's language. When you change it, GuitarStudio saves the project and restarts.
+
+tr: Ton geçişleri
+en: Tone switching
+
+
+tr: her tona kendi tuşunu da verebilirsin. USB ayak pedalı tuş gönderiyorsa o tuşu ata.
+en: you can also give each tone a key of its own. If a USB foot pedal sends keys, assign that key.
+
+tr: {0}: kısayol kaldırıldı.
+en: {0}: shortcut removed.
+
+tr: Yakınlaştır / uzaklaştır
+en: Zoom in / out
+
+tr: Hepsini varsayılana döndür
+en: Reset all to default
+
+tr: Kısayollar varsayılana döndü.
+en: Shortcuts reset to default.
+
+tr: Kayıtlı ton yok: Efektler ekranında ton yaz ve kaydet.
+en: No saved tones: build a tone on the Effects screen and save it.
+
+tr: Sonraki ton
+en: Next tone
+
+tr: Önceki ton
+en: Previous tone
+
+
+tr: Efektler ekranına git
+en: Go to the Effects screen
+
+tr: sabit
+en: fixed
+
+
+tr: Tuşa bas...
+en: Press a key...
+
+tr: Kısayolu kaldır
+en: Remove shortcut
+
+tr: Varsayılana döndür
+en: Reset to default
+
+tr: {0} artık "{1}" tonunda; "{2}" kısayolu kaldırıldı.
+en: {0} now plays "{1}"; the "{2}" shortcut was removed.
+
+tr: {0} tuşu "{1}" tonundan alındı.
+en: The {0} key was taken from the tone "{1}".
+
+tr:   ("{0}" kısayolu kaldırıldı)
+en:   (the "{0}" shortcut was removed)
+
+tr: Çal / durdur
+en: Play / stop
+
+tr: Kayıt başlat
+en: Start recording
+
+tr: Başa dön
+en: Go to start
+
+tr: Oynatma çizgisinden böl
+en: Split at the playhead
+
+tr: Seçili kaydı sil
+en: Delete the selected take
+
+tr: Projeyi kaydet
+en: Save the project
+
+tr: Metronom aç / kapat
+en: Metronome on / off
+
+tr: Looper: kayıt / çal / üstüne kayıt
+en: Looper: record / play / overdub
+
+tr: Looper: durdur
+en: Looper: stop
+
+tr: Boşluk
+en: Space
+
+tr: Geri sil
+en: Backspace
+
+tr: Boşluk tuşu çalar ve durdurur, R kayda başlar. Kısayolları sağ üstteki dişli ile değiştirebilirsin.
+en: Space plays and stops, R starts recording. Change shortcuts with the gear at the top right.
+
+tr: Gecikme için ASIO sürücüsü seç: Aygıtlar ekranında ASIO4ALL ya da ses kartının kendi sürücüsü.
+en: For low latency choose an ASIO driver: ASIO4ALL or your sound card's own driver on the Devices screen.
+
+tr: Efektler ekranında pedalları dizip tonunu kaydet; kayıt ekranındaki oklarla tonlar arasında geç.
+en: Line up pedals on the Effects screen and save your tone; switch between tones with the arrows on the Record screen.
+
+tr: Kamerayı açarsan kayıtla birlikte video da çekilir; Dışa aktar ekranından sesli MP4 alabilirsin.
+en: Turn on the camera and a video is filmed along with the take; get an MP4 with sound on the Export screen.
+
+tr: Projesiz çalarken beğendiğin bir kayıt olursa Ctrl+S ile onu kalıcı bir projeye çevirebilirsin.
+en: If you like a take while playing without a project, turn it into a lasting project with Ctrl+S.
+
+tr: Başla
+en: Start
+
+tr: Yeni proje
+en: New project
+
+tr: Boş bir projeyle kayda başla
+en: Start recording in an empty project
+
+tr: Proje aç
+en: Open project
+
+tr: Bilgisayarındaki bir projeyi seç
+en: Pick a project on your computer
+
+tr: Projesiz çal
+en: Play without a project
+
+tr: Kaydetmeden sadece çal, ton dene
+en: Just play without saving, try tones
+
+tr: Son projeler
+en: Recent projects
+
+tr: İpucu
+en: Tip
+
+tr: Sonraki
+en: Next
+
+tr: Açılışta göster
+en: Show at startup
+
+tr: Kapalıyken program doğrudan son projeyle açılır. Bu ekran Proje menüsünden her zaman açılabilir.
+en: When off, the program opens straight into the last project. This screen can always be opened from the Project menu.
+
+tr: GuitarStudio projesi ({0})
+en: GuitarStudio project ({0})
+
+tr: Henüz proje yok
+en: No projects yet
+
+tr: Yeni bir proje başlattığında burada görünür.
+en: It shows up here when you start a new project.
+
+tr: Gitar kayıt stüdyosu  ·  ASIO ile gecikmesiz kayıt
+en: Guitar recording studio  ·  latency-free recording with ASIO
+
+tr: Klasörünü göster
+en: Show folder
+
+tr: Listeden kaldır
+en: Remove from list
+
+tr: {0} kanal · {1} kayıt
+en: {0} tracks · {1} takes
+
+tr:  · {0} video
+en:  · {0} videos
+
+tr: Dikkat: ses kartı {0} Hz çalışıyor (Bluetooth kulaklık?). Aygıtlar ekranından ses kartını seç.
+en: Warning: the sound card runs at {0} Hz (Bluetooth headphones?). Choose the sound card on the Devices screen.
+
+tr: Bir ölçü sayıyor, sonra kayıt başlıyor...
+en: Counting one bar, then recording starts...
+
+tr: Kaydediliyor
+en: Recording
+
+tr: Kayıt eklendi ve diske yazıldı: {0}
+en: Take added and written to disk: {0}
+
+tr: Kayıt sürerken kamera açılıp kapatılamaz.
+en: The camera cannot be turned on or off while recording.
+
+tr: Kamera açılıyor: {0}
+en: Opening camera: {0}
+
+tr: Kamera açık: {0} ({1}x{2}, {3} kare/sn)
+en: Camera on: {0} ({1}x{2}, {3} fps)
+
+tr: Video kaydı kapatılıyor...
+en: Closing the video recording...
+
+tr: Video kaydedilemedi: {0}
+en: Could not save the video: {0}
+
+tr: Video kaydedilemedi.
+en: Could not save the video.
+
+tr: Video {0}
+en: Video {0}
+
+tr: Ses ve video kaydedildi. Çal'a basınca video sağ panelde sesle birlikte oynar; MP4'ü "Dışa aktar" ekranından alırsın.
+en: Sound and video recorded. Press Play and the video plays with the sound in the right panel; get the MP4 on the "Export" screen.
+
+tr: Kayıt sürerken video silinemez.
+en: The video cannot be deleted while recording.
+
+tr: "{0}" silinsin mi?\nVideo dosyası ({1}) diskten de silinir. Ses kayıtları kalır.
+en: Delete "{0}"?\nThe video file ({1}) is deleted from disk too. The sound recordings stay.
+
+tr: Videoyu sil
+en: Delete video
+
+tr: {0} projeden silindi; dosya program kapanınca silinecek.
+en: {0} removed from the project; the file is deleted when the program closes.
+
+tr: {0} silindi.
+en: {0} deleted.
+
+tr: Kanal {0}
+en: Track {0}
+
+tr: "{0}" kanalı ve üstündeki kayıtlar projeden silinsin mi?\n(WAV dosyaları diskte kalır.)
+en: Remove the track "{0}" and its takes from the project?\n(The WAV files stay on disk.)
+
+tr: Kanalın adı:
+en: Track name:
+
+tr: Ses dosyası ekle (altlık)
+en: Add audio file (backing track)
+
+tr: Ses dosyaları (WAV, MP3, M4A, FLAC, OGG, WMA, AIFF...)
+en: Audio files (WAV, MP3, M4A, FLAC, OGG, WMA, AIFF...)
+
+tr: Dosya okunuyor: {0}
+en: Reading file: {0}
+
+tr: Eklenemedi: {0}
+en: Could not add: {0}
+
+tr: Eklendi: {0}
+en: Added: {0}
+
+tr: {0} dosya eklendi.
+en: {0} files added.
+
+tr: Oynatma çizgisinin altında, seçili kanalda bölünecek kayıt yok.
+en: No take to split under the playhead on the selected track.
+
+tr: {0} açılıyor...
+en: Opening {0}...
+
+tr: {0} açılamadı: {1}
+en: Could not open {0}: {1}
+
+tr: {0} eklendi
+en: {0} added
+
+tr: {0} eklendi (kendi penceresi yok)
+en: {0} added (it has no window of its own)
+
+tr: {0} pluginin kendi penceresi yok.
+en: The {0} plugin has no window of its own.
+
+tr: {0} kanalında boş plugin slotu yok (en fazla {1}). Bir slotu boşalt.
+en: Track {0} has no free plugin slot (at most {1}). Free a slot.
+
+tr: Kanal yok.
+en: No track.
+
+tr: {0} kanalında ton yok, ses zaten temiz.
+en: Track {0} has no tone, the sound is already clean.
+
+tr: Ton temizlendi: {0} artık temiz (efektsiz) çalıyor.
+en: Tone cleared: {0} now plays clean (no effects).
+
+tr: Tonda Looper pedalı yok: Efektler'de "Pedal ekle" ile Looper ekle.
+en: The tone has no Looper pedal: add a Looper with "Add pedal" on the Effects screen.
+
+tr: döngü yok
+en: no loop
+
+tr: durdu
+en: stopped
+
+tr: kayıt başladı (bitirmek için tekrar bas)
+en: recording started (press again to finish)
+
+tr: döngü çalıyor
+en: loop playing
+
+tr: üstüne kayıt
+en: overdub
+
+tr: baştan çalıyor
+en: playing from the start
+
+tr: Looper: {0}
+en: Looper: {0}
+
+tr: Looper'da kaydedilmiş bir döngü yok.
+en: The Looper has no recorded loop.
+
+tr: Döngü kaydedilemedi: {0}
+en: Could not save the loop: {0}
+
+tr: Döngü {0}
+en: Loop {0}
+
+tr: Döngü yeni kanala eklendi ({0} sn, 4 kez arka arkaya). Kanaldaki ses efektsiz: tonu kayıtta zaten var.
+en: Loop added to a new track ({0} s, 4 times in a row). The track's sound is dry: its tone is already in the recording.
+
+
+tr: Ton: {0} {1}  ({2})
+en: Tone: {0} {1}  ({2})
+
+tr: Yeni proje: {0}
+en: New project: {0}
+
+tr: Proje bulunamadı: {0}
+en: Project not found: {0}
+
+tr: Proje açılıyor...
+en: Opening project...
+
+tr: Açıldı: {0}
+en: Opened: {0}
+
+tr: Açıldı, eksik dosyalar: {0}
+en: Opened, missing files: {0}
+
+tr: Projeye kaydet
+en: Save as project
+
+tr: Kaydetme
+en: Don't save
+
+tr: Projesiz çalarken yaptığın kayıtlar saklanmıyor.\nBunları yeni bir proje olarak kaydetmek ister misin?
+en: The takes you recorded without a project are not kept.\nDo you want to save them as a new project?
+
+tr: Kayıtlar silinecek
+en: The takes will be lost
+
+tr: Kaydedildi: {0}
+en: Saved: {0}
+
+tr: Proje kaydedilemedi: {0}
+en: Could not save the project: {0}
+
+tr: Önce kaydı durdur.
+en: Stop recording first.
+
+tr: Proje olarak kaydedildi: {0}
+en: Saved as a project: {0}
+
+tr: Hata: {0}
+en: Error: {0}
+
+tr: Giriş yok
+en: No input
+
+tr: Giriş {0} · {1}
+en: Input {0} · {1}
+
+tr: Vuruşa yapıştır
+en: Snap to beat
+
+tr: Kanallar
+en: Tracks
+
+tr: WAV, MP3, M4A, FLAC, OGG... yeni kanala eklenir
+en: WAV, MP3, M4A, FLAC, OGG... added to a new track
+
+tr: Böl (B)
+en: Split (B)
+
+tr: Seçili kaydı sil (Del)
+en: Delete selected take (Del)
+
+tr: Yakınlık
+en: Zoom
+
+tr: Uzaklaştır (Ctrl + teker)
+en: Zoom out (Ctrl + wheel)
+
+tr: Yakınlaştır (Ctrl + teker)
+en: Zoom in (Ctrl + wheel)
+
+tr: Tıkla: oynatma çizgisini taşı  ·  Sürükle: dışa aktarma aralığı seç  ·  Sağ tık: aralığı kaldır
+en: Click: move the playhead  ·  Drag: select an export range  ·  Right click: clear the range
+
+tr: Videonun başına git
+en: Go to the start of the video
+
+tr: Yeniden adlandır
+en: Rename
+
+tr: Kayıttaki efekti kaldır (kanalın tonuyla çal)
+en: Remove the recorded effect (play with the track's tone)
+
+tr: {0} artık temiz kayıttan, kanalın şu anki tonuyla çalıyor.
+en: {0} now plays from the clean take, with the track's current tone.
+
+tr: Kaydın adı:
+en: Name of the take:
+
+tr: Video kaydediliyor
+en: Recording video
+
+tr: Kamera açık: kayda basınca video burada oluşur
+en: Camera on: press record and the video appears here
+
+tr: Kamera kayıtları. Videoya tıkla, Del ile ya da sağ tıkla sil.
+en: Camera recordings. Click a video, delete it with Del or a right click.
+
+tr: Kamera açık
+en: Camera on
+
+tr: Kamera kapalı
+en: Camera off
+
+tr: video yok
+en: no video
+
+tr: {0} video
+en: {0} videos
+
+tr: {0} seçili · Del: sil
+en: {0} selected · Del: delete
+
+tr: K
+en: R
+
+tr: kayda hazırla
+en: arm for recording
+
+tr: S
+en: S
+
+tr: solo (yalnız bu kanal)
+en: solo (only this track)
+
+tr: M
+en: M
+
+tr: sustur
+en: mute
+
+tr: {0}: kayda hazırla (K)
+en: {0}: arm for recording (R)
+
+tr: {0}: solo
+en: {0}: solo
+
+tr: {0}: sustur
+en: {0}: mute
+
+tr: Giriş
+en: Input
+
+tr: Boş klasör
+en: Empty folder
+
+tr: Çalan ton. Tıkla: Efektler ekranında düzenle
+en: The tone playing. Click: edit on the Effects screen
+
+tr: Ton yok: oklarla seç
+en: No tone: pick one with the arrows
+
+tr:  · kapalı
+en:  · off
+
+tr: Ölçü 1.1
+en: Bar 1.1
+
+tr: Aygıtlar ekranından bağlan
+en: Connect on the Devices screen
+
+tr: Kayıt
+en: Record
+
+tr: Aygıtlar
+en: Devices
+
+tr: Akort
+en: Tuner
+
+tr: Proje
+en: Project
+
+tr: Yeni proje, aç, kaydet, klasörü aç
+en: New project, open, save, open folder
+
+tr: Ayarlar: kısayollar ve ton geçişleri
+en: Settings: shortcuts and tone switching
+
+tr: Başa dön (Home)
+en: Go to start (Home)
+
+tr: Çal / durdur (Boşluk)
+en: Play / stop (Space)
+
+tr: Durdur
+en: Stop
+
+tr: Kaydı başlat / durdur (R)
+en: Start / stop recording (R)
+
+tr: Ölçü (vuruş sayısı)
+en: Time signature (beats per bar)
+
+tr: Çalarken ve kaydederken tık sesi
+en: Click sound while playing and recording
+
+tr: Sayım
+en: Count-in
+
+tr: Kayıttan önce bir ölçü say
+en: Count one bar before recording
+
+tr: Ses kartı: Aygıtlar ekranından değiştir
+en: Sound card: change it on the Devices screen
+
+tr: Tempo: yaz ve Enter'a bas, ya da üzerinde tekeri çevir
+en: Tempo: type and press Enter, or turn the wheel over it
+
+tr: Proje: {0}
+en: Project: {0}
+
+tr: Sayım açık
+en: Count-in on
+
+tr: Sayım kapalı
+en: Count-in off
+
+tr: Sayım...
+en: Counting...
+
+tr: Ölçü {0}.{1}
+en: Bar {0}.{1}
+
+tr: Sayıyor
+en: Counting
+
+tr: Kayıtta
+en: Recording
+
+tr: Başlangıç ekranı...
+en: Start screen...
+
+tr: Proje aç...
+en: Open project...
+
+tr: Projeye kaydet (Ctrl+S)
+en: Save as project (Ctrl+S)
+
+tr: Kaydet (Ctrl+S)
+en: Save (Ctrl+S)
+
+tr: Proje klasörünü aç
+en: Open project folder
+
+tr: Klasör açılamadı: {0}
+en: Could not open the folder: {0}
+
+tr: Standart (E A D G B E)
+en: Standard (E A D G B E)
+
+tr: Yarım ton pes (Eb)
+en: Half step down (Eb)
+
+tr: Drop D (D A D G B E)
+en: Drop D (D A D G B E)
+
+tr: Bir ton pes (D G C F A D)
+en: Whole step down (D G C F A D)
+
+tr: Drop C (C G C F A D)
+en: Drop C (C G C F A D)
+
+tr: DADGAD
+en: DADGAD
+
+tr: Open G (D G D G B D)
+en: Open G (D G D G B D)
+
+tr: Open D (D A D F# A D)
+en: Open D (D A D F# A D)
+
+tr: Kromatik (her nota)
+en: Chromatic (any note)
+
+tr: Teli tek tek çal; ibre ortadaki yeşile gelince akortludur. Akort pedalı gibi, bu ekran açıkken bütün sesler kısılır.
+en: Play the strings one by one; the string is in tune when the needle reaches the green in the middle. Like a tuner pedal, all sound is muted while this screen is open.
+
+tr: Teller  ·  tıkla: o teli kilitle, tekrar tıkla: otomatik
+en: Strings  ·  click: lock that string, click again: automatic
+
+tr: Ayarlar
+en: Settings
+
+tr: Giriş (gitarın bağlı olduğu)
+en: Input (where the guitar is plugged in)
+
+tr: Akort düzeni
+en: Tuning
+
+tr: Çift tık: 440 Hz
+en: Double click: 440 Hz
+
+tr: Referans (La / A4)
+en: Reference (A4)
+
+tr: Neredeyse her şey 440 Hz'dir. Kayda eşlik ettiğin parça başka bir referansla kaydedildiyse buradan değiştir.
+en: Almost everything is at 440 Hz. If the song you play along with was recorded at another reference, change it here.
+
+tr: Akort pedalı gibi: ekrandan çıkınca sesler kendiliğinden geri gelir.
+en: Like a tuner pedal: the sound comes back by itself when you leave this screen.
+
+tr: Sesler kısık
+en: Sound muted
+
+tr: Sesler açık
+en: Sound on
+
+tr: pes
+en: flat
+
+tr: tiz
+en: sharp
+
+tr:  cent
+en:  cent
+
+tr: Akortlu
+en: In tune
+
+tr: Pes: teli sıkıştır ↑
+en: Flat: tighten the string ↑
+
+tr: Tiz: teli gevşet ↓
+en: Sharp: loosen the string ↓
+
+tr: Bir tel çal
+en: Play a string
+
+tr: Teli tek başına, açık (basmadan) çal.
+en: Play the string on its own, open (not fretted).
+
+tr: Aygıtlar ekranından ses kartına bağlan.
+en: Connect to a sound card on the Devices screen.
+
+tr: {0}. tel
+en: String {0}
+
+tr: kilitli
+en: locked
+
+tr: Sürükle: seviye  ·  Teker: ince ayar  ·  Çift tık: 0 dB
+en: Drag: level  ·  Wheel: fine tune  ·  Double click: 0 dB
+
+tr: Sürükle: değiştir  ·  Çift tık: ortala
+en: Drag: change  ·  Double click: center
+
+tr: Simge durumuna küçült
+en: Minimize
+
+tr: Kapat
+en: Close
+
+tr: Ekranı kapla / geri al
+en: Maximize / restore
+
+tr: Kamera {0}
+en: Camera {0}
+
+tr: Kamera açılamadı: {0}
+en: Could not open the camera: {0}
+
+tr: Kamera bulunamadı
+en: Camera not found
+
+tr: Kamera açılamadı (başka bir program kullanıyor olabilir)
+en: Could not open the camera (another program may be using it)
+
+tr: Kamera okunamadı
+en: Could not read the camera
+
+tr: Kamera görüntüsü RGB'ye çevrilemiyor
+en: The camera picture cannot be converted to RGB
+
+tr: Kamera görüntü boyutunu bildirmedi
+en: The camera did not report its picture size
+
+tr: Kamera bağlantısı kesildi
+en: The camera was disconnected
+
+tr: Video dosyası açılamadı: {0}
+en: Could not open the video file: {0}
+
+tr: Video dosyası kapatılamadı: {0}
+en: Could not close the video file: {0}
+
+tr: Kameralar listelenemedi
+en: Could not list the cameras
+
+tr: Video açılamadı: {0}
+en: Could not open the video: {0}
+
+tr: Videoda görüntü yok
+en: The video has no picture
+
+tr: Video çözülemiyor
+en: The video cannot be decoded
+
+tr: Video boyutu okunamadı
+en: Could not read the video size
+
+tr: Video okunamadı
+en: Could not read the video
+
+tr: Video okunurken hata
+en: Error while reading the video
+
+tr: MP4 dosyası oluşturulamadı
+en: Could not create the MP4 file
+
+tr: Kodlayıcı başlatılamadı
+en: Could not start the encoder
+
+tr: H.264 kodlayıcı bulunamadı
+en: H.264 encoder not found
+
+tr: Görüntü biçimi kodlayıcıya uymadı
+en: The picture format does not fit the encoder
+
+tr: AAC kodlayıcı bulunamadı
+en: AAC encoder not found
+
+tr: Ses biçimi kodlayıcıya uymadı
+en: The audio format does not fit the encoder
+
+tr: Kare yazılamadı
+en: Could not write the frame
+
+tr: MP4 dosyası tamamlanamadı
+en: Could not finish the MP4 file
+
+tr: Gürültü kapısı
+en: Noise gate
+
+tr: Çalmadığın anlardaki vızıltıyı keser
+en: Cuts the hum in the moments you are not playing
+
+tr: Kompresör
+en: Compressor
+
+tr: Sesi dengeler, sustain verir
+en: Evens out the sound, adds sustain
+
+tr: Swell
+en: Swell
+
+tr: Notalar vurulmadan, keman gibi yükselerek gelir
+en: Notes come in without the attack, rising like a violin
+
+tr: Octave
+en: Octave
+
+tr: Bir oktav alt ve üst ses ekler
+en: Adds a note one octave below and above
+
+tr: Pitch Shifter
+en: Pitch Shifter
+
+tr: Çaldığını istediğin aralıkta tize ya da pese taşır
+en: Moves what you play up or down by the interval you choose
+
+tr: Wah
+en: Wah
+
+tr: Rezonanslı tepe; otomatik ile vuruşa göre açılır
+en: A resonant peak; in auto mode it opens with your picking
+
+tr: Boost
+en: Boost
+
+tr: Temiz seviye artışı, solo için
+en: Clean level boost, for solos
+
+tr: Treble Booster
+en: Treble Booster
+
+tr: 60'ların tiz yükseltici kutusu
+en: The treble booster box of the 60s
+
+tr: Overdrive
+en: Overdrive
+
+tr: Yeşil kutu: orta frekans vurgulu yumuşak drive
+en: Green box: smooth drive with a mid boost
+
+tr: Şeffaf Drive
+en: Transparent Drive
+
+tr: Gitarın sesini koruyan, temizle karışan drive
+en: A drive that keeps your guitar's sound and blends in the clean
+
+tr: Distortion
+en: Distortion
+
+tr: Sert, yoğun distorsiyon
+en: Hard, dense distortion
+
+tr: Metal
+en: Metal
+
+tr: Yüksek gain, sıkı bas, ayarlanır orta
+en: High gain, tight bass, adjustable mids
+
+tr: Fuzz
+en: Fuzz
+
+tr: Kalın, yünlü fuzz
+en: Thick, woolly fuzz
+
+tr: Lambalı amfi kafası: gain, bas, orta, tiz
+en: Tube amp head: gain, bass, middle, treble
+
+tr: Kabin
+en: Cabinet
+
+tr: 4x12 hoparlör kabini (amfi/distortion sonrası)
+en: 4x12 speaker cabinet (after the amp/distortion)
+
+tr: Akustik
+en: Acoustic
+
+tr: Elektro gitarı akustik gibi duyurur
+en: Makes an electric guitar sound like an acoustic
+
+tr: Bas, orta, tiz ve alçak kesme
+en: Bass, middle, treble and low cut
+
+tr: Grafik EQ
+en: Graphic EQ
+
+tr: 7 bantlı grafik EQ, 100 Hz - 6,4 kHz
+en: 7-band graphic EQ, 100 Hz - 6.4 kHz
+
+tr: Volume
+en: Volume
+
+tr: Ses pedalı: kıs, aç, elle yükselt
+en: Volume pedal: turn down, up, swell by hand
+
+tr: Lo-Fi
+en: Lo-Fi
+
+tr: Bit azaltma: tozlu, dijital, bozuk ses
+en: Bit crushing: dusty, digital, broken sound
+
+tr: Ring Mod
+en: Ring Mod
+
+tr: Çan gibi, robotik, akortsuz sesler
+en: Bell-like, robotic, out-of-tune sounds
+
+tr: Phaser
+en: Phaser
+
+tr: Dönen, süpürülen çentikler
+en: Swirling, sweeping notches
+
+tr: Vibe
+en: Vibe
+
+tr: 60'ların nabız gibi atan, sulu dalgalanması
+en: The pulsing, watery throb of the 60s
+
+tr: Chorus
+en: Chorus
+
+tr: Dalgalanan, genişleyen ses
+en: A shimmering, widening sound
+
+tr: Doubler
+en: Doubler
+
+tr: İki kez kaydedilmiş gibi geniş stereo ses
+en: A wide stereo sound, as if recorded twice
+
+tr: Vibrato
+en: Vibrato
+
+tr: Perde titreşimi, şarkıcı vibratosu gibi
+en: Pitch wobble, like a singer's vibrato
+
+tr: Flanger
+en: Flanger
+
+tr: Jet uçağı vınlaması
+en: Jet plane whoosh
+
+tr: Rotary
+en: Rotary
+
+tr: Dönen hoparlör kabini, org sesi gibi
+en: A rotating speaker cabinet, like an organ
+
+tr: Tremolo
+en: Tremolo
+
+tr: Ses seviyesi titreşimi
+en: Volume wobble
+
+tr: Auto Pan
+en: Auto Pan
+
+tr: Ses sağla sol arasında gidip gelir
+en: The sound moves back and forth between right and left
+
+tr: Delay
+en: Delay
+
+tr: Yankı / tekrar
+en: Echo / repeats
+
+tr: Tape Echo
+en: Tape Echo
+
+tr: Bantlı eko: sıcak, dalgalanan tekrarlar
+en: Tape echo: warm, wavering repeats
+
+tr: Reverse Delay
+en: Reverse Delay
+
+tr: Çaldığın ters dönerek geri gelir
+en: What you play comes back reversed
+
+tr: Reverb
+en: Reverb
+
+tr: Oda ve salon ambiyansı
+en: Room and hall ambience
+
+tr: Çaldığını kaydedip döngüde çalar, üstüne katman ekle
+en: Records what you play and plays it in a loop, add layers on top
+
+tr: Eşik
+en: Threshold
+
+tr: Kapanma
+en: Release
+
+tr: Oran
+en: Ratio
+
+tr: Atak
+en: Attack
+
+tr: Bırakma
+en: Release
+
+tr: Hassasiyet
+en: Sensitivity
+
+tr: Yükselme
+en: Rise
+
+tr: Alt oktav
+en: Sub octave
+
+tr: Üst oktav
+en: Upper octave
+
+tr: Temiz
+en: Clean
+
+tr: İnce
+en: Fine
+
+tr: Pedal
+en: Pedal
+
+tr: Otomatik
+en: Auto
+
+tr: Rezonans
+en: Resonance
+
+tr: Seviye
+en: Level
+
+tr: Gain
+en: Gain
+
+tr: Tiz
+en: Treble
+
+tr: Bas
+en: Bass
+
+tr: Orta frek.
+en: Mid freq.
+
+tr: Sustain
+en: Sustain
+
+tr: Presence
+en: Presence
+
+tr: Master
+en: Master
+
+tr: Boyut
+en: Size
+
+tr: Parlaklık
+en: Brightness
+
+tr: Gövde
+en: Body
+
+tr: Alçak kesme
+en: Low cut
+
+tr: Orta frekans
+en: Mid frequency
+
+tr: 100
+en: 100
+
+tr: 200
+en: 200
+
+tr: 400
+en: 400
+
+tr: 800
+en: 800
+
+tr: 1,6k
+en: 1.6k
+
+tr: 3,2k
+en: 3.2k
+
+tr: 6,4k
+en: 6.4k
+
+tr: Ses
+en: Volume
+
+tr: En az
+en: Minimum
+
+tr: Bit
+en: Bits
+
+tr: Örnekleme
+en: Sample rate
+
+tr: Frekans
+en: Frequency
+
+tr: Gezinme
+en: Sweep
+
+tr: Hız
+en: Rate
+
+tr: Derinlik
+en: Depth
+
+tr: Geri besleme
+en: Feedback
+
+tr: Yoğunluk
+en: Intensity
+
+tr: Kayma
+en: Drift
+
+tr: Genişlik
+en: Width
+
+tr: Sertlik
+en: Hardness
+
+tr: Tekrar
+en: Repeats
+
+tr: Yıpranma
+en: Wear
+
+tr: Oda
+en: Room
+
+tr: Yumuşaklık
+en: Damping
+
+tr: Ön gecikme
+en: Pre-delay
+
+tr: Döngü
+en: Loop
+
+tr: Katman
+en: Layer
+
+tr: Pan
+en: Pan
+
+tr: Varsayılan Windows aygıtları
+en: Default Windows devices
+
+tr: Sinyal belli bir seviyenin altına düşünce sesi kapatır. Çalmadığın anlarda yüksek gain'in vızıltısını ve uğultusunu keser; çaldığında kapı açılır.
+en: Mutes the sound when the signal falls below a level. Cuts the buzz and hum of high gain in the moments you are not playing; the gate opens when you play.
+
+tr: Zincirin en başı (ya da distortion'dan hemen sonra).
+en: At the very start of the chain (or right after the distortion).
+
+tr: Eşiği, notalarının sonu kesilmeyecek kadar aşağıda tut: önce yükselt, kuyruklar kesiliyorsa biraz geri al.
+en: Keep the threshold low enough that your notes' endings are not cut: raise it first, and back off a little if the tails get cut.
+
+tr: Metal, djent, yüksek gain'li her şey
+en: Metal, djent, anything with high gain
+
+tr: Yüksek vuruşları bastırıp sessiz kısımları yükseltir: ses daha eşit, notalar daha uzun (sustain). Temiz tonlarda vuruşlara 'tok' bir oturuş verir.
+en: Pushes down the loud hits and lifts the quiet parts: a more even sound, longer notes (sustain). On clean tones it gives the attack a 'tight' feel.
+
+tr: Başta: kapıdan sonra, drive pedallarından önce.
+en: At the start: after the gate, before the drive pedals.
+
+tr: Oranı 3-4 civarında tut; Eşik ne kadar düşükse o kadar sıkıştırır. Kazanç ile kaybolan seviyeyi geri ver.
+en: Keep the ratio around 3-4; the lower the threshold, the more it squeezes. Give back the lost level with Gain.
+
+tr: Funk, country, temiz arpejler, slide
+en: Funk, country, clean arpeggios, slide
+
+tr: Bir duraklamadan sonra başlayan her notanın vuruşunu siler, sesi yavaşça açar: gitarın ses düğmesini serçe parmağınla açıyormuşsun gibi. Keman ya da yaylı çalgı gibi bir giriş.
+en: Removes the attack of every note that starts after a pause and fades the sound in slowly: as if you were rolling up the guitar's volume knob with your little finger. An entry like a violin or strings.
+
+tr: Başta, drive'dan önce; arkasına delay ve reverb koyunca çok güzel olur.
+en: At the start, before the drive; with a delay and reverb after it, it sounds beautiful.
+
+tr: Hassasiyet notalarını yakalayacak kadar düşük olsun; Yükselme 300-600 ms keman gibi, 1 sn üstü ambient pad gibi.
+en: Set Sensitivity low enough to catch your notes; Rise at 300-600 ms is like a violin, above 1 s like an ambient pad.
+
+tr: Ambient, post-rock, film müziği
+en: Ambient, post-rock, film music
+
+tr: Çaldığın notanın bir oktav altını ve üstünü ekler. Alt oktav basçı varmış gibi kalın bir taban, üst oktav ise 60'ların oktav fuzz'ı gibi parlak, metalik bir renk verir.
+en: Adds a note one octave below and one above the note you play. The sub octave gives a thick base as if a bass player joined; the upper octave gives a bright, metallic colour like the octave fuzz of the 60s.
+
+tr: Zincirin başı: drive'dan ve modülasyondan önce, temiz sinyalde en iyi takip eder.
+en: At the start of the chain: before drive and modulation, it tracks best on the clean signal.
+
+tr: Analog oktav pedalları gibi tek notalarda en iyisidir; akorlarda karışır. Gitarın boyun manyetiği ve ton düğmesini kısmak takibi kolaylaştırır.
+en: Like analog octave pedals it works best on single notes; chords get muddy. The guitar's neck pickup and a lower tone knob make tracking easier.
+
+tr: Funk, garage rock, Jack White tarzı riffler
+en: Funk, garage rock, Jack White style riffs
+
+tr: Çaldığını istediğin aralıkta (±12 yarım ton) kaydırır. Karışım düşükken temizle birlikte bir armoni (harmonizer), yüksekken başka perdeden çalan bir gitar olur. İnce ile birkaç cent kaydırmak hafif bir 'detune' kalınlığı verir.
+en: Shifts what you play by the interval you choose (±12 semitones). With a low Mix it is a harmony together with the clean signal (harmonizer); with a high Mix it becomes a guitar playing at another pitch. Shifting a few cents with Fine gives a slight 'detune' thickness.
+
+tr: Başta, drive'dan önce: temiz sinyalde daha temiz kayar.
+en: At the start, before the drive: it shifts more cleanly on a clean signal.
+
+tr: Rock soloları, armonili riffler, deneysel
+en: Rock solos, harmonized riffs, experimental
+
+tr: Dar ve rezonanslı bir frekans tepesini aşağı yukarı gezdirir; 'vak-vak' diye konuşan ses. Otomatik açıkken tepe vuruşun gücüne göre kendiliğinden açılır (envelope filter).
+en: Moves a narrow, resonant frequency peak up and down; a voice that 'talks' wah-wah. With Auto on, the peak opens by itself with how hard you pick (envelope filter).
+
+tr: Drive pedallarından önce: daha canlı ve klasik bir wah.
+en: Before the drive pedals: a livelier, classic wah.
+
+tr: Pedal düğmesini yarıda bırakırsan sabit bir 'yarı açık wah' tonu elde edersin, solo için bilinen bir hiledir.
+en: Leave the Pedal knob halfway and you get a fixed 'cocked wah' tone, a well-known trick for solos.
+
+tr: Funk, 70'ler rock, wah soloları
+en: Funk, 70s rock, wah solos
+
+tr: Sesi rengini çok değiştirmeden yükseltir. Solo anında öne çıkmak ya da amfiyi/distortion'ı daha sert sürmek için.
+en: Raises the level without changing the colour much. To stand out during a solo, or to drive the amp/distortion harder.
+
+tr: Drive'dan önce (daha çok gain için) ya da zincirin sonunda (sadece daha yüksek ses için).
+en: Before the drive (for more gain) or at the end of the chain (just for more volume).
+
+tr: Seviyeyi 6-10 dB aç, Ton ile biraz tiz eklemek solo sesini netleştirir.
+en: Turn the level up 6-10 dB; adding a little treble with Tone makes a solo sound clearer.
+
+tr: Her tarz; solo için
+en: Any style; for solos
+
+tr: 60'ların tek transistörlü germanyum tiz yükselticisi: tizi çok, basları az yükseltir. Kirli bir amfinin önünde sesi bandın içinden keserek öne çıkarır.
+en: The single-transistor germanium treble booster of the 60s: it boosts the treble a lot and the bass a little. In front of a dirty amp it cuts through the mix and pushes the sound forward.
+
+tr: Zincirin başı, amfi ya da drive'dan önce.
+en: At the start of the chain, before the amp or drive.
+
+tr: Aralık düşükken (300-600 Hz) daha dolgun, yüksekken (2-3 kHz) daha keskin bir ses verir. Tek başına temiz amfide sert duyulabilir, kirli amfiyle kullan.
+en: With a low Range (300-600 Hz) it sounds fuller, with a high one (2-3 kHz) sharper. On its own into a clean amp it can sound harsh; use it with a dirty amp.
+
+tr: 60'lar-70'ler İngiliz rock, blues rock
+en: 60s-70s British rock, blues rock
+
+tr: Sesi yumuşakça kırpar: sıcak, orta frekansları öne çıkan bir drive. Az açınca temiz sesi 'kirletir', çok açınca blues ve rock solo sesi verir. Yeşil kutulu klasik overdrive'lardan esinlenir.
+en: Clips the sound softly: a warm drive with the mids forward. A little 'dirties up' the clean sound, a lot gives a blues and rock solo sound. Inspired by the classic green overdrive boxes.
+
+tr: Kompresör/wah'tan sonra, amfiden önce.
+en: After the compressor/wah, before the amp.
+
+tr: Drive düşük, Seviye yüksek: amfiyi boost'lar, tonu sıkılaştırır. Metalciler de distortion'ın önünde böyle kullanır.
+en: Drive low, Level high: it boosts the amp and tightens the tone. Metal players use it like this in front of a distortion too.
+
+tr: Blues, klasik rock, country
+en: Blues, classic rock, country
+
+tr: 'Şeffaf' overdrive: temiz sesi kırpılmış sesle karıştırır, böylece gitarın kendi karakteri kaybolmaz; ses sadece daha büyük ve itilmiş olur. Gain arttıkça temiz kısım azalır. Altın renkli efsane kutulardan esinlenir.
+en: A 'transparent' overdrive: it mixes the clean sound with the clipped one, so the guitar's own character is not lost; the sound just gets bigger and pushed. The more gain, the less clean. Inspired by the legendary gold boxes.
+
+tr: Drive bölümünün başı; boost gibi başka bir drive'ın önünde de çok kullanılır.
+en: At the start of the drive section; also often used in front of another drive, like a boost.
+
+tr: Gain 2-3, Çıkış yüksek: amfiye 'her zaman açık' bir canlılık. Gain'i açınca hafif kirli bir blues/rock sesi.
+en: Gain 2-3, Output high: an 'always on' liveliness for the amp. Turn up the gain for a slightly dirty blues/rock sound.
+
+tr: Blues, indie, country, rock
+en: Blues, indie, country, rock
+
+tr: Overdrive'dan daha sert ve yoğun kırpma: kalın, sıkıştırılmış, sustain'i uzun bir ses. Power chord ve riffler için.
+en: Harder, denser clipping than an overdrive: a thick, compressed sound with long sustain. For power chords and riffs.
+
+tr: Drive bölümünde, amfi ve kabinden önce.
+en: In the drive section, before the amp and cabinet.
+
+tr: Gain'i sonuna kadar açmak her zaman daha iyi değildir: kayıtta biraz daha az gain riffleri daha net duyurur.
+en: Gain all the way up is not always better: a little less gain makes riffs clearer on a recording.
+
+tr: Hard rock, punk, metal
+en: Hard rock, punk, metal
+
+tr: Yüksek gain'li metal distortion: kırpmadan önce basları keserek sıkı bir taban, iki sert kırpma katmanıyla yoğun bir ses duvarı. Orta frekansı ve yerini ayrı ayrı ayarlayabilirsin.
+en: High-gain metal distortion: it cuts the bass before clipping for a tight low end, with two hard clipping stages for a dense wall of sound. You can set the mids and their frequency separately.
+
+tr: Drive bölümünde; önüne gürültü kapısı koymak neredeyse şarttır.
+en: In the drive section; a noise gate in front of it is almost a must.
+
+tr: Orta'yı biraz yükseltip Orta frek. 700-900 Hz'de tutmak mikste riffleri duyurur. Gain'i 10'a dayamak yerine 6-8 daha net.
+en: Raising Middle a little and keeping Mid freq. at 700-900 Hz makes riffs heard in the mix. Gain at 6-8 is clearer than pushing it to 10.
+
+tr: Metal, thrash, djent, metalcore
+en: Metal, thrash, djent, metalcore
+
+tr: Sinyali neredeyse kare dalgaya çevirir: kalın, yünlü, vızıldayan bir ses. 60'ların psikedelik sesinin temeli.
+en: Turns the signal almost into a square wave: a thick, woolly, buzzing sound. The basis of the psychedelic sound of the 60s.
+
+tr: Drive'ların en başı, wah'tan önce ya da sonra (dene, ikisi de kullanılır).
+en: At the very start of the drives, before or after the wah (try it, both are used).
+
+tr: Gitarın ses düğmesini kısınca fuzz temizlenir: tek pedalla hem temiz hem kirli çalabilirsin.
+en: Roll down the guitar's volume knob and the fuzz cleans up: clean and dirty with a single pedal.
+
+tr: 60'lar rock, stoner, shoegaze
+en: 60s rock, stoner, shoegaze
+
+tr: Lambalı bir amfi kafası: Gain ile kirlenmeyi, Bas/Orta/Tiz ile tonu, Presence ile parlaklığı, Master ile genel seviyeyi ayarlarsın. Tonun gövdesi buradan gelir.
+en: A tube amp head: Gain sets the dirt, Bass/Middle/Treble the tone, Presence the brightness, Master the overall level. The body of the tone comes from here.
+
+tr: Drive pedallarından sonra, kabinden hemen önce.
+en: After the drive pedals, right before the cabinet.
+
+tr: Orta frekansı kısmak 'scoop' metal sesi verir ama mikste kaybolur; kayıtta Orta'yı 5 civarında tutmak daha iyi duyulur.
+en: Cutting the mids gives a 'scooped' metal sound but gets lost in the mix; on a recording, Middle around 5 is heard better.
+
+tr: Her tarz
+en: Any style
+
+tr: Hoparlör kabinini taklit eder: amfi/distortion sesinin cızırtılı tizlerini yumuşatır ve 'odada çalan amfi' gibi duyurur. Distortion kullanıyorsan şarttır.
+en: Imitates a speaker cabinet: softens the fizzy highs of the amp/distortion and makes it sound like 'an amp playing in a room'. A must if you use distortion.
+
+tr: Amfiden hemen sonra; modülasyon ve yankıdan önce.
+en: Right after the amp; before modulation and echo.
+
+tr: Boyut büyüdükçe bas kalınlaşır; Parlaklık ile mikrofonun hoparlöre yakınlığını ayarlar gibi düşün.
+en: The bigger the Size, the thicker the bass; think of Brightness as moving the microphone closer to the speaker.
+
+tr: Amfi ya da distortion olan her ton
+en: Any tone with an amp or distortion
+
+tr: Elektro gitarı akustiğe yaklaştırır: manyetiğin kalın orta frekanslarını oyar, akustik gövdenin bas rezonansını ve parlak, havadar tizleri ekler, biraz da 'ahşap' tını katar.
+en: Brings an electric guitar closer to an acoustic: carves out the pickup's thick mids, adds the bass resonance of an acoustic body and bright, airy highs, plus a bit of 'wooden' tone.
+
+tr: Amfi ve kabin yerine kullan (onlarla birlikte değil); kompresörden sonra.
+en: Use it instead of the amp and cabinet (not together with them); after the compressor.
+
+tr: Boyun manyetiğiyle ve temiz çal. Gövde fazla gelirse kıs; arkasına az bir reverb koymak gerçekçiliği artırır.
+en: Play clean with the neck pickup. If the Body is too much, turn it down; a little reverb after it makes it more real.
+
+tr: Akustik bölümler, pop, folk
+en: Acoustic parts, pop, folk
+
+tr: Bas, orta ve tizi ayrı ayrı yükseltip alçaltır, alçak kesme ile gereksiz basları temizler. Tonun mikste yerini bulmasını sağlar.
+en: Raises and lowers bass, middle and treble separately, and cleans up unneeded bass with the low cut. Helps the tone find its place in the mix.
+
+tr: Amfi/kabinden sonra (ton düzeltme) ya da drive'dan önce (drive'ı şekillendirme).
+en: After the amp/cabinet (tone correction) or before the drive (shaping the drive).
+
+tr: Kesmek, yükseltmekten daha doğal duyulur: önce sorunlu frekansı kıs.
+en: Cutting sounds more natural than boosting: first turn down the problem frequency.
+
+tr: 7 bantlı grafik EQ: 100 Hz'den 6,4 kHz'e kadar her oktavı ayrı ayrı ±15 dB ayarlarsın, bir de genel seviye. Klasik grafik EQ pedallarının bantları.
+en: 7-band graphic EQ: set each octave from 100 Hz to 6.4 kHz separately by ±15 dB, plus an overall level. The bands of the classic graphic EQ pedals.
+
+tr: Drive'dan önce (drive'ın rengini değiştirir) ya da amfiden sonra (son ton ayarı).
+en: Before the drive (changes the drive's colour) or after the amp (final tone setting).
+
+tr: 800 Hz ve 1,6k'yı biraz kaldırıp Seviye'yi açmak klasik bir solo boost'tur. Uğultu varsa 200'ü, cızırtı varsa 6,4k'yı kıs.
+en: Raising 800 Hz and 1.6k a little and turning up Level is a classic solo boost. If it booms, cut 200; if it fizzes, cut 6.4k.
+
+tr: Ses pedalı: sesi kısıp açar. Kulağa eşit gelen (logaritmik) bir eğrisi var, düğmeyi oynatırken çıtırdamaz. En az düğmesi pedalın inebileceği en düşük seviyeyi belirler.
+en: Volume pedal: turns the sound down and up. It has a curve that sounds even to the ear (logarithmic), and does not crackle while you move the knob. The Minimum knob sets the lowest level the pedal can go down to.
+
+tr: Drive'dan sonra (gain değişmeden sadece ses kısılır), delay ve reverb'den önce (kuyruklar kesilmez).
+en: After the drive (only the volume goes down, the gain stays), before the delay and reverb (the tails are not cut).
+
+tr: En az'ı 3-4'e alıp Ses'i kısarak sakin bölümler için hazır bir 'ritim seviyesi' elde edebilirsin.
+en: Set Minimum to 3-4 and turn down Volume for a ready 'rhythm level' for quiet parts.
+
+tr: Her tarz; country ve ambient'te swell için
+en: Any style; for swells in country and ambient
+
+tr: Bit sayısını ve örnekleme hızını düşürür: tozlu, grenli, eski sampler ya da bozuk oyun konsolu sesi.
+en: Lowers the bit depth and the sample rate: a dusty, grainy sound of an old sampler or a broken game console.
+
+tr: Zincirde istediğin yerde; reverb'den önce daha 'kayıt gibi', sonra daha bozuk duyulur.
+en: Anywhere in the chain; before the reverb it sounds more 'like a recording', after it more broken.
+
+tr: Bit 8-10 ve Örnekleme 8-11 kHz hafif 'lo-fi', Bit 3-4 tam dijital bozulma. Karışım ile temizle harmanla.
+en: Bits 8-10 and Sample rate 8-11 kHz is a light 'lo-fi', Bits 3-4 full digital breakdown. Blend with the clean using Mix.
+
+tr: Lo-fi, chiptune, indie, deneysel
+en: Lo-fi, chiptune, indie, experimental
+
+tr: Gitarı bir sinüs dalgasıyla çarpar: notalar yerine frekansların toplamı ve farkı duyulur. Çan gibi, robotik, akortsuz sesler. Gezinme frekansı yavaşça oynatır.
+en: Multiplies the guitar with a sine wave: instead of notes you hear the sum and difference of the frequencies. Bell-like, robotic, out-of-tune sounds. Sweep moves the frequency slowly.
+
+tr: Drive'dan sonra ya da modülasyonun yanında.
+en: After the drive, or next to the modulation.
+
+tr: Düşük frekans (20-60 Hz) tremolo gibi titrer; 200 Hz üstü çan ve robot sesine döner. Tek notalarda en ilginç sonucu verir.
+en: A low frequency (20-60 Hz) wobbles like a tremolo; above 200 Hz it turns into bells and robot voices. Gives the most interesting results on single notes.
+
+tr: Deneysel, stoner, sci-fi efektleri
+en: Experimental, stoner, sci-fi effects
+
+tr: Frekans çentiklerini ileri geri süpürür: dönen, 'su altında' gibi hareketli bir ses.
+en: Sweeps frequency notches back and forth: a swirling sound that moves as if 'under water'.
+
+tr: Drive ve amfiden sonra, delay ve reverb'den önce.
+en: After the drive and amp, before the delay and reverb.
+
+tr: Yavaş hız ve düşük geri besleme ritim partisyonlarına incelikli bir hareket katar.
+en: A slow rate and low feedback add a subtle movement to rhythm parts.
+
+tr: 70'ler rock, funk, Van Halen tarzı riffler
+en: 70s rock, funk, Van Halen style riffs
+
+tr: 60'ların sonunun nabız gibi atan, sulu dalgalanması. Aslında bir lambanın dört ışık sensörünü yakıp söndürmesiyle çalışır; aşamalar eşit olmadığı için phaser'dan farklı, daha düzensiz bir 'kalp atışı' vardır.
+en: The pulsing, watery throb of the late 60s. Originally a lamp switching four light sensors on and off; since the stages are not equal, it has a more irregular 'heartbeat' than a phaser.
+
+tr: Drive'dan sonra (klasik olarak fuzz'ın arkasında), delay'den önce.
+en: After the drive (classically behind a fuzz), before the delay.
+
+tr: Karışım ortada chorus'a benzer, en üstte vibrato olur. Yavaş hız ve yüksek yoğunluk klasik 'sulu' solo sesi.
+en: With Mix in the middle it is like a chorus, at the top it becomes vibrato. A slow rate and high intensity give the classic 'watery' solo sound.
+
+tr: Psikedelik rock, blues rock, Hendrix ve Gilmour tarzı
+en: Psychedelic rock, blues rock, Hendrix and Gilmour style
+
+tr: Sesin hafif gecikmeli ve perdesi oynayan bir kopyasını ekler: birden fazla gitar çalıyormuş gibi geniş, parıltılı bir ses.
+en: Adds a slightly delayed copy of the sound with a moving pitch: a wide, shimmering sound as if more than one guitar were playing.
+
+tr: Modülasyon bölümünde, delay ve reverb'den önce.
+en: In the modulation section, before the delay and reverb.
+
+tr: Temiz tonda Karışım %50 parlak 80'ler sesi verir; distortion'la az kullan.
+en: On a clean tone, Mix 50% gives the bright 80s sound; use it sparingly with distortion.
+
+tr: 80'ler, new wave, temiz arpejler
+en: 80s, new wave, clean arpeggios
+
+tr: Partiyi iki kez çalıp kaydetmişsin gibi duyurur: birkaç on milisaniye geç ve zamanı hafifçe kayan bir kopya bir yana, orijinal öbür yana gider. Stüdyoda 'double tracking' denen geniş ritim sesi.
+en: Makes the part sound as if you played and recorded it twice: a copy a few tens of milliseconds late, drifting slightly in time, goes to one side and the original to the other. The wide rhythm sound called 'double tracking' in the studio.
+
+tr: Sonlara doğru, delay ve reverb'den önce.
+en: Towards the end, before the delay and reverb.
+
+tr: Süre 20-30 ms ve Genişlik yüksek: geniş distortion ritimleri. Kulaklıkla dinleyince fark daha net duyulur.
+en: Time 20-30 ms and a high Width: wide distortion rhythms. With headphones the difference is clearer.
+
+tr: Rock ve metal ritimleri, pop
+en: Rock and metal rhythms, pop
+
+tr: Sesin perdesini düzenli olarak hafifçe yükseltip alçaltır, şarkıcı vibratosu ya da hafifçe sallanan bir tremolo kolu gibi. Temiz ses karışmaz, bu yüzden chorus'tan farklı olarak 'akort dalgalanması' gibi duyulur.
+en: Raises and lowers the pitch slightly and regularly, like a singer's vibrato or a gently shaken tremolo arm. No clean sound is mixed in, so unlike a chorus it sounds like a 'tuning wobble'.
+
+tr: Az derinlik ve orta hız eski bant kaydı gibi, çok derinlik ve hız Leslie'ye benzer bir çalkantı verir.
+en: Little depth and a medium rate sound like an old tape recording, a lot of depth and rate give a churning sound like a Leslie.
+
+tr: Indie, shoegaze, surf, lo-fi
+en: Indie, shoegaze, surf, lo-fi
+
+tr: Çok kısa ve değişen bir gecikme: jet uçağı gibi 'vuuuş' süpürmeleri. Geri besleme arttıkça metalik ve keskinleşir.
+en: A very short, changing delay: 'whoosh' sweeps like a jet plane. The more feedback, the more metallic and sharp.
+
+tr: Modülasyon bölümünde, amfiden sonra.
+en: In the modulation section, after the amp.
+
+tr: Negatif geri besleme daha oyuk, pozitif daha metalik bir renk verir.
+en: Negative feedback gives a hollower colour, positive a more metallic one.
+
+tr: 70'ler-80'ler rock, efekt anları
+en: 70s-80s rock, effect moments
+
+tr: Org kayıtlarının dönen hoparlör kabini: tizler dönen bir hornu, baslar dönen bir tamburdan çıkar. Ses yükselip alçalır, perdesi oynar (Doppler) ve sağla sol arasında döner. Hızı değiştirince motorlar gibi yavaşça hızlanıp yavaşlar.
+en: The rotating speaker cabinet of organ recordings: the highs come from a spinning horn, the bass from a spinning drum. The sound rises and falls, its pitch moves (Doppler) and it turns between right and left. When you change the speed it speeds up and slows down gradually, like motors.
+
+tr: Drive'dan sonra; bu kabinin kendi lambalı amfisi var (Drive düğmesi).
+en: After the drive; this cabinet has its own tube amp (the Drive knob).
+
+tr: Hız'ı 1 Hz civarından 6 Hz'e çevirmek (yavaş/hızlı geçişi) bu efektin en bilinen hareketidir.
+en: Turning Rate from about 1 Hz to 6 Hz (the slow/fast switch) is this effect's best-known move.
+
+tr: Psikedelik rock, blues, gospel, 70'ler
+en: Psychedelic rock, blues, gospel, 70s
+
+tr: Sesin seviyesini düzenli aralıklarla açıp kısar: eski amfilerin titreşen sesi. Sertlik arttıkça yumuşak dalgadan kesik kesik 'helikopter' sesine döner.
+en: Turns the volume up and down at regular intervals: the pulsing sound of old amps. The more Hardness, the more it turns from a soft wave into a choppy 'helicopter' sound.
+
+tr: Zincirin sonlarına doğru, delay ve reverb'den önce.
+en: Towards the end of the chain, before the delay and reverb.
+
+tr: Hızı şarkının temposuna yakın ayarla, dalga ritimle birlikte nefes alsın.
+en: Set the rate close to the song's tempo, so the wave breathes with the rhythm.
+
+tr: Surf, rockabilly, blues, ambient
+en: Surf, rockabilly, blues, ambient
+
+tr: Sesi kendiliğinden sağla sol arasında gezdirir: stereo bir tremolo. Kulaklıkta ve stereo mikste etkilidir.
+en: Moves the sound between right and left by itself: a stereo tremolo. Works on headphones and in a stereo mix.
+
+tr: Sonlara doğru, delay ve reverb'den önce ya da sonra.
+en: Towards the end, before or after the delay and reverb.
+
+tr: Hızı temponun bir katına ayarla; yavaş hız ve orta derinlik mikse incelikli bir hareket katar.
+en: Set the rate to a multiple of the tempo; a slow rate and medium depth add a subtle movement to the mix.
+
+tr: Ambient, psikedelik, elektronik
+en: Ambient, psychedelic, electronic
+
+tr: Çaldığını gecikmeyle tekrarlar: tek bir yankıdan (slapback) uzayıp giden tekrarlara kadar. Solo sesine derinlik verir.
+en: Repeats what you play with a delay: from a single echo (slapback) to repeats that go on and on. Gives depth to a solo sound.
+
+tr: Sonlarda: reverb'den önce.
+en: Near the end: before the reverb.
+
+tr: Tekrar %20-35 ve Karışım %20-25 çalarken duyulup mikste kaybolmaz. Noktalı sekizlik süre 'ambient rock' sesidir.
+en: Feedback 20-35% and Mix 20-25% is heard while playing and does not get lost in the mix. A dotted eighth time is the 'ambient rock' sound.
+
+tr: Solo, ambient, U2 tarzı riffler, rockabilly
+en: Solos, ambient, U2 style riffs, rockabilly
+
+tr: Bant döngüsüne kaydeden eski eko makineleri: her tekrar biraz daha karanlık, ince ve bant doyumuyla hafif kirli. Bant hızı dalgalanır (Yıpranma), tekrarların perdesi oynar. Tekrar'ı %100 üstüne açınca kendi kendine çoğalır.
+en: The old echo machines that record onto a tape loop: each repeat a bit darker, thinner and slightly dirty from tape saturation. The tape speed wavers (Wear) and the pitch of the repeats moves. Turn Repeats above 100% and it builds up by itself.
+
+tr: Sonlarda, reverb'den önce; bazen amfinin önüne de konur.
+en: Near the end, before the reverb; sometimes also put in front of the amp.
+
+tr: Süre'yi çalarken çevirmek tekrarların perdesini kaydırır, bantlı ekoların bilinen hilesidir. Yıpranma %20-40 sıcak, eski bir ses.
+en: Turning Time while playing bends the pitch of the repeats, the well-known trick of tape echoes. Wear at 20-40% is a warm, old sound.
+
+tr: Rockabilly, dub, psikedelik, ambient
+en: Rockabilly, dub, psychedelic, ambient
+
+tr: Biraz önce çaldığını tersine çevirip geri getirir: notalar yükselerek gelir, ters çalınan bant gibi. Rüya gibi, gizemli bir ses.
+en: Brings back what you just played reversed: the notes swell in, like a tape played backwards. A dreamy, mysterious sound.
+
+tr: Sonlarda, reverb'den önce.
+en: Near the end, before the reverb.
+
+tr: Süre'yi şarkının bir ölçüsüne yakın ayarla; yavaş ve uzun notalarda en güzel sonucu verir. Karışım %100'de sadece ters ses duyulur.
+en: Set Time close to one bar of the song; it sounds best on slow, long notes. At Mix 100% you only hear the reversed sound.
+
+tr: Psikedelik, ambient, shoegaze, film müziği
+en: Psychedelic, ambient, shoegaze, film music
+
+tr: Sesi bir odada, salonda ya da katedralde çalıyormuş gibi duyurur: ses arkasında yumuşak bir kuyruk bırakır.
+en: Makes it sound as if you were playing in a room, a hall or a cathedral: the sound leaves a soft tail behind.
+
+tr: Zincirin en sonu.
+en: At the very end of the chain.
+
+tr: Kayıtta az kullan (Karışım %15-25): fazla reverb mikste sesi geriye iter, sonra eklemek her zaman mümkün.
+en: Use little of it while recording (Mix 15-25%): too much reverb pushes the sound back in the mix, and you can always add it later.
+
+tr: Her tarz; ambient ve shoegaze'de bol
+en: Any style; lots of it in ambient and shoegaze
+
+tr: Çaldığını kaydedip döngü halinde tekrar tekrar çalar: önce ritmi kaydet, üstüne solo at; ya da katman katman bir parça kur. Ekranında ne yaptığı, döngü süresi ve döngünün neresinde olduğu görünür.
+en: Records what you play and plays it again and again in a loop: record the rhythm first, then solo over it; or build a song layer by layer. Its screen shows what it is doing, the loop length and where in the loop it is.
+
+tr: Zincirin en sonu: döngü önündeki efektlerle birlikte kaydedilir. Ton değiştirince Looper yeni tonun sonuna taşınır ve döngü çalmaya devam eder: ritmi bir tonla kaydet, başka tonla solo at.
+en: At the very end of the chain: the loop is recorded with the effects in front of it. When you change the tone, the Looper moves to the end of the new tone and the loop keeps playing: record the rhythm with one tone, solo with another.
+
+tr: Ayak düğmesi: 1. bas kayıt, 2. bas döngü çalar, sonra bas: üstüne kayıt / çal. Çift bas: durdur. Klavyeden L ve Shift+L. Kayıt yaparken çalan döngü kayda duyulduğu gibi girer; Kanala aktar düğmesi döngüyü ayrıca kendi kanalına koyar. En uzun döngü 60 sn.
+en: Footswitch: 1st press records, 2nd press plays the loop, then press: overdub / play. Double press: stop. From the keyboard L and Shift+L. A loop playing while you record goes into the take as you hear it; the Send to track button also puts the loop on a track of its own. The longest loop is 60 s.
+
+tr: Tek kişilik canlı performans, pratik, beste
+en: Solo live performance, practice, songwriting
+
+tr: Parlak temiz + chorus
+en: Bright clean + chorus
+
+tr: Blues crunch
+en: Blues crunch
+
+tr: Rock crunch
+en: Rock crunch
+
+tr: Hard rock solo
+en: Hard rock solo
+
+tr: Modern / djent
+en: Modern / djent
+
+tr: Grunge
+en: Grunge
+
+tr: 60'lar fuzz
+en: 60s fuzz
+
+tr: Rockabilly slapback
+en: Rockabilly slapback
+
+tr: Noktalı sekizlik delay
+en: Dotted eighth delay
+
+tr: Funk wah
+en: Funk wah
+
+tr: Surf tremolo
+en: Surf tremolo
+
+tr: Ambient
+en: Ambient
+
+tr: Shoegaze
+en: Shoegaze
+
+tr: Rotary / org
+en: Rotary / organ
+
+tr: Oktav funk
+en: Octave funk
+
+tr: Metal (Metal pedalı)
+en: Metal (Metal pedal)
+
+tr: Keman swell
+en: Violin swell
+
+tr: Lo-fi bant
+en: Lo-fi tape
+
+tr: Looper pratik
+en: Looper practice
+
+tr: Yarım ton
+en: Semitones
+
+tr: Yarım ton +12 ve Karışım %50: oktav yukarı armoni. -12 ile Karışım %100: gitar basa dönüşür. Yarım tonu çalarken çevirirsen whammy gibi kayar.
+en: Semitones +12 and Mix 50%: octave-up harmony. -12 with Mix 100%: the guitar turns into a bass. Turn the semitones while playing and it glides like a whammy.
+
+tr: Ses yukarıdan aşağı pluginlerden geçer. Kayıt duyduğun sesle (pluginlerle) alınır; temiz hâli de ayrıca saklanır.
+en: The sound goes through the plugins from top to bottom. The take is recorded the way you hear it (with the plugins); the clean version is kept too.
+
+tr: Her kanal kendi WAV dosyasına yazılır: audio\<kanal>-<zaman>.wav (ham ses, 32 bit); tonu olan kanalda yanında duyulan efektli ses de
+en: Each track is written to its own WAV file: audio\<track>-<time>.wav (raw sound, 32 bit); on a track with a tone, the sound you hear with effects goes next to it
+
+tr: Kanala aktar: döngüyü kendi kanalına koy (ayrı düzenlemek ve dışa aktarmak için)
+en: Send to track: put the loop on a track of its own (to edit and export it separately)
+
+tr: %{0}
+en: {0}%
+tr: Projeyi sil
+en: Delete project
+tr: Projeyi sil...
+en: Delete project...
+tr: açık
+en: open
+tr: "{0}" silinemez: {1}\nKlasörü Windows Gezgini'nde kendin silebilirsin; listeden kaldırmak için sağ tıkla.
+en: "{0}" cannot be deleted: {1}\nYou can delete the folder yourself in File Explorer; right-click to remove it from the list.
+tr: "{0}" projesini silmek istediğinize emin misiniz?\n\nKlasör ve içindeki her şey (kayıtlar, videolar, ayarlar) bilgisayardan silinir:\n{1}\n{2} dosya, {3} MB\n\nDosyalar Geri Dönüşüm Kutusu'na taşınır.
+en: Are you sure you want to delete the project "{0}"?\n\nThe folder and everything in it (takes, videos, settings) is deleted from the computer:\n{1}\n{2} files, {3} MB\n\nThe files are moved to the Recycle Bin.
+tr: Klasör okunamadı.
+en: The folder could not be read.
+tr: Proje bir sürücünün kökünde duruyor.
+en: The project is at the root of a drive.
+tr: Klasörde proje dosyası yok.
+en: There is no project file in the folder.
+tr: Klasörde kayıtlı tonların dosyası da var.
+en: The folder also holds your saved tones file.
+tr: Proje kendi klasöründe değil ({0}).
+en: The project is not in a folder of its own ({0}).
+tr: Bazı dosyalar kullanımda olduğu için silinemedi: {0}
+en: Some files could not be deleted because they are in use: {0}
+tr: Sürücü ayarları (ASIO paneli)
+en: Driver settings (ASIO panel)
+tr: ASIO panelini kapat (ayarlar kalır)
+en: Close the ASIO panel (the settings stay)
+tr: ASIO paneli programın içine alınamadı; kendi penceresinde açıldı.
+en: The ASIO panel could not be placed inside the program; it opened in its own window.
+tr: Bankalar
+en: Banks
+tr: Detaylar
+en: Details
+tr: Yeni banka
+en: New bank
+tr: Yeni klasör: kendi tonlarını grupla
+en: New folder: group your own tones
+tr: Ton, banka ya da pedal adına göre ara (Esc: temizle)
+en: Search by tone, bank or pedal name (Esc: clear)
+tr: Hazır bankalar
+en: Factory banks
+tr: Favoriler
+en: Favorites
+tr: Kullanıcı bankaları
+en: User banks
+tr: Arama sonucu · {0}
+en: Search results · {0}
+tr: Ton listesi · {0}
+en: Tone list · {0}
+tr: Favori yok: bir tonun yanındaki yıldıza bas.
+en: No favorites: click the star next to a tone.
+tr: Kendi tonların burada durur: pedallardan ton yaz, Kaydet'e bas.
+en: Your own tones live here: build a tone from pedals and press Save.
+tr: Bir ton seç: pedalları ve bilgileri burada görünür.
+en: Pick a tone: its pedals and details show here.
+tr: Senin tonun
+en: Your tone
+tr: Banka
+en: Bank
+tr: Numara
+en: Number
+tr: Kısayol
+en: Shortcut
+tr: Oluşturulma
+en: Created
+tr: Değiştirilme
+en: Modified
+tr: Çalıyor
+en: Playing
+tr: Yıldızladığın tonlar
+en: The tones you starred
+tr: Klasöre koymadığın kendi tonların
+en: Your own tones that are in no folder
+tr: Tıkla: tonlarını göster · sağ tık: adlandır, sil
+en: Click: show its tones · right click: rename, delete
+tr:  · tıkla: çal · yıldız: favori · sağ tık: adlandır, klasöre taşı, sil
+en:  · click: play · star: favorite · right click: rename, move to folder, delete
+tr:  · harici plugin
+en:  · external plugin
+tr: Sayım: kayda kalan vuruş
+en: Count-in: beats left before recording
+tr: Kayıtlı: {0} bankasında, {1} numara
+en: Saved: in the {0} bank, number {1}
+tr: Soldaki tonlardan istediklerini Pedalım'a ekle. Kayıt ekranındaki oklar ve Sonraki / Önceki ton tuşları Pedalım'daki tonlar arasında sırayla geçer; 
+en: Add the tones you want from the left to My pedal. The arrows on the Record screen and the Next / Previous tone keys step through the tones on My pedal in order; 
+tr: Tonlar
+en: Tones
+tr: + ile Pedalım'a ekle
+en: + adds to My pedal
+tr: Pedalım
+en: My pedal
+tr: {0} / {1} pedalda
+en: {0} / {1} on the pedal
+tr: Tıkla: aç / kapat
+en: Click: open / close
+tr: Pedalda
+en: On pedal
+tr: Pedalım'dan çıkar
+en: Remove from My pedal
+tr: Pedalım'ın sonuna ekle
+en: Add to the end of My pedal
+tr: {0} ton
+en: {0} tones
+tr: Pedalın boş. Soldaki listeden tonlara "Ekle" de: oklar ve tuşlar onlar arasında geçer.
+en: Your pedal is empty. Press "Add" on tones in the list on the left: the arrows and keys step through them.
+tr: (Kısayollar'dan değişir)
+en: (change it in Shortcuts)
+tr: Pedalım boş: Ayarlar > Ton geçişleri'nden Pedalım'a ton ekle.
+en: My pedal is empty: add tones to it in Settings > Tone switching.
+tr: Plugin: {0}  ({1})
+en: Plugin: {0}  ({1})
+tr: plugin · {0}
+en: plugin · {0}
+tr: Kanaldaki VST plugin: tek bir ton gibi listede. Kanaldan kaldırınca listeden de çıkar.
+en: A VST plugin on the track: it is on the list like one tone. Remove it from the track and it leaves the list too.
+
+tr: YouTube
+en: YouTube
+
+tr: YouTube linkindeki videonun sesini yeni kanala ekler
+en: Adds the sound of a YouTube video to a new track
+
+tr: YouTube linkini yapıştır (videonun sesi yeni bir kanala eklenir):
+en: Paste a YouTube link (the video's sound goes on a new track):
+
+tr: YouTube'dan ses ekle
+en: Add audio from YouTube
+
+tr: Bu bir YouTube linki değil:\n{0}
+en: This is not a YouTube link:\n{0}
+
+tr: YouTube'dan ses almak için ücretsiz yt-dlp aracı gerekiyor (tek dosya, yaklaşık 20 MB).\nResmi sayfasından şu klasöre indirilsin mi?\n{0}
+en: Getting audio from YouTube needs the free yt-dlp tool (a single file, about 20 MB).\nDownload it from its official page into this folder?\n{0}
+
+tr: YouTube: hazırlanıyor...
+en: YouTube: preparing...
+
+tr: yt-dlp indiriliyor: %{0}
+en: Downloading yt-dlp: {0}%
+
+tr: YouTube sesi indiriliyor: %{0}
+en: Downloading YouTube audio: {0}%
+
+tr: YouTube'dan alınamadı: {0}
+en: Couldn't get it from YouTube: {0}
+
+tr: Ses okunuyor: {0}
+en: Reading audio: {0}
+
+tr: Klasör oluşturulamadı: {0}
+en: Couldn't create folder: {0}
+
+tr: yt-dlp indirilemedi (dosya eksik)
+en: Couldn't download yt-dlp (file incomplete)
+
+tr: yt-dlp çıkış kodu {0}
+en: yt-dlp exit code {0}
+
+# ---- tone collection (MoreTones) and its banks ----
+
+tr: Caz
+en: Jazz
+
+tr: Kristal temiz
+en: Crystal clean
+
+tr: Stüdyo temiz
+en: Studio clean
+
+tr: Temiz arpej
+en: Clean arpeggio
+
+tr: 80'ler temiz chorus
+en: 80s clean chorus
+
+tr: Kırılma eşiği
+en: Edge of breakup
+
+tr: Sıcak temiz
+en: Warm clean
+
+tr: Teksas blues
+en: Texas blues
+
+tr: Tweed amfi
+en: Tweed amp
+
+tr: Klasik rock (Plexi)
+en: Classic rock (Plexi)
+
+tr: 70'ler hard rock
+en: 70s hard rock
+
+tr: 80'ler stadyum
+en: 80s arena
+
+tr: Rock ritim
+en: Rock rhythm
+
+tr: Alternatif rock
+en: Alternative rock
+
+tr: Garaj rock
+en: Garage rock
+
+tr: Modern metal ritim
+en: Modern metal rhythm
+
+tr: Şarkı söyleyen solo
+en: Singing lead
+
+tr: Uzun sustain
+en: Endless sustain
+
+tr: Yünlü fuzz solo
+en: Woolly fuzz lead
+
+tr: Oktav fuzz solo
+en: Octave fuzz lead
+
+tr: Disko funk
+en: Disco funk
+
+tr: Zarf wah (auto)
+en: Envelope wah (auto)
+
+tr: Caz temiz
+en: Jazz clean
+
+tr: Caz trio
+en: Jazz trio
+
+tr: Caz füzyon
+en: Jazz fusion
+
+tr: Pop ritim
+en: Pop rhythm
+
+tr: Synthwave gece
+en: Synthwave night
+
+tr: Sonsuz pad
+en: Endless pad
+
+tr: Ters dünya
+en: Upside down
+
+tr: Bantlı eko rüyası
+en: Tape echo dream
+
+tr: Okyanus tremolo
+en: Ocean tremolo
+
+tr: Bozuk radyo
+en: Broken radio
+
+tr: Beşli harmoni
+en: Fifth harmony
+
+tr: Bas gitar (oktav)
+en: Bass guitar (octave)
+
+tr: Vibe makinesi
+en: Vibe machine
+
+tr: Nashville temiz
+en: Nashville clean
+
+# ---- user guide (HelpScreen) ----
+
+tr: Kullanım kılavuzu ve geliştirici bilgileri
+en: User guide and developer details
+
+tr: Kullanım kılavuzu
+en: User guide
+
+tr: Programı adım adım öğren
+en: Learn the program step by step
+
+tr: BÖLÜMLER
+en: SECTIONS
+
+tr: GELİŞTİRİCİ
+en: DEVELOPER
+
+tr: Tasarım ve geliştirme
+en: Design and development
+
+tr: E-posta gönder
+en: Send an e-mail
+
+tr: Kılavuz bulunamadı
+en: Guide not found
+
+tr: Açılamadı: {0}
+en: Couldn't open: {0}
+
+tr: {0} kayıt
+en: {0} recordings
+
+tr: Canlı yayın
+en: Live stream
+
+tr: YAYINDA {0}
+en: ON AIR {0}
+
+tr: Yeniden bağlanıyor
+en: Reconnecting
+
+tr: Bağlanıyor
+en: Connecting
+
+tr: YouTube, Twitch, Kick, Instagram ya da TikTok'ta kamera ve tüm kanalların sesiyle canlı yayın
+en: Go live on YouTube, Twitch, Kick, Instagram or TikTok with the camera and the sound of all tracks
+
+tr: Kaydı izle
+en: Watch the recording
+
+tr: Canlı yayın kaydediliyor
+en: Recording the live stream
+
+tr: Canlı yayın kayıtları. Çift tıkla izle, Del ile ya da sağ tıkla sil.
+en: Live stream recordings. Double-click to watch, Del or right-click to delete.
+
+tr: Yayında
+en: On air
+
+tr: Yayın kapalı
+en: Off air
+
+tr: Canlı yayın başlatılıyor...
+en: Starting the live stream...
+
+tr: Canlı yayındasın.
+en: You are live.
+
+tr: Yayın bağlantısı koptu, yeniden bağlanılıyor...
+en: The stream lost its connection, reconnecting...
+
+tr: Canlı yayın durdu: {0}
+en: The live stream stopped: {0}
+
+tr: Canlı yayın bitti.
+en: The live stream has ended.
+
+tr: Canlı yayın kaydı yazılamadı: {0}
+en: The live stream recording could not be written: {0}
+
+tr: Canlı yayın {0}
+en: Live stream {0}
+
+tr: Canlı yayın kaydı eklendi. MP4'ü "Dışa aktar" ekranından alırsın.
+en: Live stream recording added. Get the MP4 on the Export screen.
+
+tr: Canlı yayın sürüyor. Program kapanırsa yayın biter.
+en: You are still live. Closing the program ends the stream.
+
+tr: Canlı yayın kaydı
+en: Live stream recording
+
+tr: Yayında izleyicilerin gördüğü görüntü ve duyduğu ses (MP4)
+en: What the viewers saw and heard on air (MP4)
+
+tr: Henüz canlı yayın kaydı yok
+en: No live stream recording yet
+
+tr: Canlı yayındayken Kaydet'e basınca burada oluşur
+en: Press Record while on air to make one
+
+tr: Yatay (16:9)
+en: Wide (16:9)
+
+tr: Dikey (9:16)
+en: Tall (9:16)
+
+tr: Yatay: YouTube, Twitch, Kick · Dikey: Instagram, TikTok
+en: Wide: YouTube, Twitch, Kick · Tall: Instagram, TikTok
+
+tr: İnternetinin yükleme hızı bunun en az bir buçuk katı olmalı
+en: Your upload speed should be at least one and a half times this
+
+tr: 2,5 Mbit/s
+en: 2.5 Mbit/s
+
+tr: 4 Mbit/s
+en: 4 Mbit/s
+
+tr: 6 Mbit/s
+en: 6 Mbit/s
+
+tr: Kamerayı aç
+en: Turn camera on
+
+tr: Yayını dene (10 sn)
+en: Test it (10 s)
+
+tr: Yayını başlat
+en: Go live
+
+tr: Yayını bitir
+en: End stream
+
+tr: Yayın bitiriliyor...
+en: Ending the stream...
+
+tr: Platform
+en: Platform
+
+tr: Sunucu adresi
+en: Server address
+
+tr: Göster
+en: Show
+
+tr: Gizle
+en: Hide
+
+tr: Yayın anahtarı (kimseyle paylaşma)
+en: Stream key (never share it)
+
+tr: Görüntü sesten geç geliyorsa artır, erken geliyorsa azalt. "Yayını dene" ile kontrol et.
+en: Raise it when the picture comes later than the sound, lower it when it comes earlier. Check with "Test it".
+
+tr: Görüntü
+en: Picture
+
+tr: Kalite
+en: Quality
+
+tr: Ses gecikmesi
+en: Sound delay
+
+tr: Ses: tüm kanallar, tonlar ve pluginler (ana çıkış). Metronom yayına gitmez. Yayındayken Kaydet'e basarsan yayın da projeye kaydedilir.
+en: Sound: all tracks, tones and plugins (main output). The metronome is not sent. Press Record while on air and the stream is recorded into the project too.
+
+tr: Yayında {0}, ama internet ya da bilgisayar yetişemiyor: kaliteyi düşür.
+en: On air {0}, but the internet or the PC cannot keep up: lower the quality.
+
+tr: Yayında: {0}  ·  {1}
+en: On air: {0}  ·  {1}
+
+tr: Bağlantı koptu, yeniden bağlanılıyor...
+en: Connection lost, reconnecting...
+
+tr: Platforma bağlanılıyor...
+en: Connecting to the platform...
+
+tr: Yayında değil
+en: Off air
+
+tr: Kamera durdu: {0}
+en: The camera stopped: {0}
+
+tr: Kamera: {0}
+en: Camera: {0}
+
+tr: Kamera kapalı: görüntü yerine logo gider
+en: Camera off: the logo is sent instead
+
+tr: Ses kartı bağlı değil: yayın sessiz olur.\nYine de başlatılsın mı?
+en: No sound card is connected: the stream will be silent.\nStart it anyway?
+
+tr: Canlı yayın bitirilsin mi?
+en: End the live stream?
+
+tr: Canlı yayın için ücretsiz FFmpeg programı gerekiyor (bir kez, yaklaşık 115 MB).\nŞu klasöre indirilsin mi?\n{0}
+en: Going live needs the free FFmpeg program (once, about 115 MB).\nDownload it into this folder?\n{0}
+
+tr: FFmpeg indiriliyor...
+en: Downloading FFmpeg...
+
+tr: FFmpeg indiriliyor: %{0}
+en: Downloading FFmpeg: {0}%
+
+tr: FFmpeg eksik ya da bozuk indi, yeniden dene.
+en: FFmpeg arrived incomplete or damaged, try again.
+
+tr: 10 saniyelik deneme çekiliyor: çal ve kameraya bak (yayına gitmez)...
+en: Filming a 10 second test: play and look at the camera (it is not sent anywhere)...
+
+tr: Deneme videosu açıldı. Ses görüntüden önce geliyorsa ses gecikmesini artır.
+en: The test video is open. If the sound comes before the picture, raise the sound delay.
+
+tr: Olmadı: {0}
+en: That did not work: {0}
+
+tr: Başka (RTMP)
+en: Other (RTMP)
+
+tr: Anahtar: studio.youtube.com > Oluştur > Canlı yayına başla > Yayın anahtarı. İlk kez canlı yayın açan kanalda telefon doğrulaması ve 24 saate kadar bekleme gerekir.
+en: Key: studio.youtube.com > Create > Go live > Stream key. A channel going live for the first time needs phone verification and up to 24 hours of waiting.
+
+tr: Anahtar: dashboard.twitch.tv > Ayarlar > Yayın > Birincil Yayın Anahtarı.
+en: Key: dashboard.twitch.tv > Settings > Stream > Primary Stream Key.
+
+tr: Sunucu adresi ve anahtar: Kick'in yayın ayarlarında (Stream URL ve Stream Key). İkisini de buraya yapıştır.
+en: Server address and key: in Kick's stream settings (Stream URL and Stream Key). Paste both here.
+
+tr: instagram.com > Oluştur > Canlı video ekranındaki adres ve anahtarı yapıştır; her yayında değişir. Yayın başlayınca Instagram'da ayrıca "Canlı yayına geç"e bas. Dikey görüntü seç. Herkese açık hesap ve en az 1.000 takipçi istenir.
+en: Paste the address and key from instagram.com > Create > Live video; they change for every stream. Once it runs, also press "Go live" on Instagram. Choose the tall picture. A public account with at least 1,000 followers is required.
+
+tr: TikTok LIVE Center'daki sunucu adresi ve anahtarı yapıştır. TikTok bu anahtarı her hesaba vermez. Dikey görüntü seç.
+en: Paste the server address and key from TikTok LIVE Center. TikTok does not give every account a key. Choose the tall picture.
+
+tr: RTMP ya da RTMPS kabul eden herhangi bir sunucunun adresi ve anahtarı.
+en: Address and key of any server that takes RTMP or RTMPS.
+
+tr: Sunucu adresi rtmp:// ya da rtmps:// ile başlamalı.
+en: The server address must start with rtmp:// or rtmps://.
+
+tr: Yayın anahtarını yapıştır.
+en: Paste the stream key.
+
+tr: Yayın anahtarında boşluk olmamalı: yeniden kopyala.
+en: The stream key must not contain spaces: copy it again.
+
+tr: Deneme videosu hazırlanamadı.
+en: The test video could not be made.
+
+tr: Sunucuya ulaşılamadı: internet bağlantını ve sunucu adresini kontrol et.
+en: The server could not be reached: check your internet connection and the server address.
+
+tr: Bağlantı koptu ve yeniden kurulamadı.
+en: The connection was lost and could not be restored.
+
+tr: Platform yayını kabul etmedi: yayın anahtarını ve sunucu adresini kontrol et (hesabın canlı yayına açık mı?).
+en: The platform did not accept the stream: check the stream key and server address (is your account allowed to go live?).
+
+tr: Yeni proje...
+en: New project...
+
+tr: Projeyi oluştur
+en: Create project
+
+tr: Proje adı
+en: Project name
+
+tr: Projenin kaydedileceği yer
+en: Where to save the project
+
+tr: Tempo (BPM)
+en: Tempo (BPM)
+
+tr: Ölçü
+en: Time signature
+
+tr: İlk kanalın adı
+en: First track's name
+
+tr: Projeye bir ad yaz.
+en: Type a name for the project.
+
+tr: Projenin kaydedileceği klasörü seç.
+en: Choose the folder to save the project in.
+
+tr: Bu adda bir klasör zaten var: başka bir ad yaz.
+en: A folder with this name already exists: type another name.
+
+tr: Tempo 30 ile 300 arasında olmalı.
+en: The tempo must be between 30 and 300.
+
+tr: İlk kanala bir ad yaz.
+en: Type a name for the first track.
+
+tr: Klasör: {0}
+en: Folder: {0}
+
+tr: Bu klasöre yazılamıyor: başka bir yer seç.
+en: This folder cannot be written to: choose another place.
+
+tr: Silindi: {0}. Geri almak için: {1}
+en: Deleted: {0}. To undo: {1}
+
+tr: Geri alınacak bir düzenleme yok.
+en: There is no edit to undo.
+
+tr: Son düzenleme geri alınamadı: üstüne yeni kayıt yapılmış.
+en: The last edit could not be undone: something was recorded over it.
+
+tr: Düzenleme geri alındı.
+en: Edit undone.
+
+tr: Düzenlemeyi geri al
+en: Undo edit
+
+tr: Bu kayıtta ses yok.
+en: This take is silent.
+
+tr: {0}: ses {1} dB ayarlandı.
+en: {0}: volume set by {1} dB.
+
+tr: Efekt hazırlanıyor...
+en: Preparing the effect...
+
+tr: {0} sn
+en: {0} s
+
+tr: Efektler: {0}
+en: Effects: {0}
+
+tr: Dinle
+en: Listen
+
+tr: Uygula
+en: Apply
+
+tr: Fade in (yavaşça açıl)
+en: Fade in (rise slowly)
+
+tr: Fade out (yavaşça kısıl)
+en: Fade out (fall slowly)
+
+tr: Kaydın sesi
+en: Take volume
+
+tr: Sesi eşitle
+en: Normalize volume
+
+tr: En yüksek yeri -1 dB olacak şekilde kaydı açar ya da kısar
+en: Turns the take up or down so its loudest point is at -1 dB
+
+tr: Kaydı baştan çalar; çalarken ayarları değiştirebilirsin
+en: Plays the take from its start; you can change the settings while it plays
+
+tr: Hepsini kaldır
+en: Remove all
+
+tr: Kaydı ilk haline getirir
+en: Puts the take back as it was recorded
+
+tr: Sürükle: değiştir  ·  Teker: ince ayar  ·  Çift tık: sıfırla
+en: Drag: change  ·  Wheel: fine tune  ·  Double-click: reset
+
+tr: Bu kayıt efekt için çok uzun: önce kısa parçalara böl ya da dosyayı kısalt.
+en: This take is too long for an effect: use a shorter file.
+
+tr: Kaydın dosyası değişmez: efektleri istediğin zaman değiştirebilir ya da kaldırabilirsin.
+en: The recorded file is not changed: you can edit or remove the effects at any time.
+
+tr: Dinlemek için önce Aygıtlar ekranından ses kartına bağlan.
+en: To listen, first connect to the sound card on the Devices screen.
+
+tr: Fade in: {0}
+en: Fade in: {0}
+
+tr: Fade out: {0}
+en: Fade out: {0}
+
+tr: Fade in: sürükle, ses yavaşça açılsın
+en: Fade in: drag to make the sound rise slowly
+
+tr: Fade out: sürükle, ses yavaşça kısılsın
+en: Fade out: drag to make the sound fall slowly
+
+tr: Sürükle: kaydı buradan kırp (ses silinmez, geri çekebilirsin)
+en: Drag: trim the take here (nothing is deleted, you can drag it back)
+
+tr: Fade in / fade out...
+en: Fade in / fade out...
+
+tr: Kaydın sesi...
+en: Take volume...
+
+tr: Tüm efektleri kaldır
+en: Remove all effects
+
+tr: Çoğalt (arkasına ekle)
+en: Duplicate (add after it)
